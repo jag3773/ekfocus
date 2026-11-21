@@ -59,9 +59,6 @@ publish: true
 modified: 2026-11-15T19:37:24.284Z
 ---
 
-# Movements That Change the World
-Links: [Amazon.com Link](https://smile.amazon.com/Movements-That-Change-World-Spreading/dp/0830836195/ref=sr_1_1?dchild=1&keywords=movements+that+change&qid=1608483808&sr=8-1)
-
 ## Bibliography
     Addison, Steve, Alan Hirsch, and Bob Roberts Jr. 2011. _Movements That Change the World: Five Keys to Spreading the Gospel_. Illustrated edition. Downers Grove, Ill: IVP Books.
 

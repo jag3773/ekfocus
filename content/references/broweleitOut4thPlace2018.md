@@ -67,9 +67,6 @@ publish: true
 modified: 2026-11-16T01:39:14.877Z
 ---
 
-# Out of the 4th Place
-Links: [Amazon.com Link](https://www.amazon.com/Out-4th-Place-Matt-Broweleit-ebook/dp/B07HC8HFSS/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1700618368&sr=8-1)
-
 ## Bibliography
     Broweleit, Matt, and Dudley Callison. 2018. _Out of the 4th Place_. Back Deck Books.
 

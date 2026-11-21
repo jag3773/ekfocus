@@ -39,9 +39,6 @@ publish: true
 modified: 2026-11-17T22:39:39.597Z
 ---
 
-# Atomic Habits
-Links: [Amazon.com Link](https://smile.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299/ref=sr_1_1?dchild=1&keywords=atomic+habits&qid=1608516798&sr=8-1)
-
 ## Bibliography
     Clear, James. 2018. _Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones_. Illustrated edition. New York: Avery.
 

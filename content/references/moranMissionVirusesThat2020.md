@@ -32,8 +32,6 @@ publish: true
 modified: 2026-11-17T22:19:56.847Z
 ---
 
-# Mission Viruses That Can Kill Disciple Making Movements
-
 ## Bibliography
     Moran, Roy. 2020. “Mission Viruses That Can Kill Disciple Making Movements.” September 1, 2020. [https://www.missionfrontiers.org/issue/article/mission-viruses-that-can-kill-disciple-making-movements](https://www.missionfrontiers.org/issue/article/mission-viruses-that-can-kill-disciple-making-movements).
 

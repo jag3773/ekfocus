@@ -27,8 +27,6 @@ publish: true
 modified: 2026-11-17T22:13:36.028Z
 ---
 
-# The Danger of ‘Make-Believe’ Orthodoxy
-
 ## Bibliography
     Christopherson, Jeff. 2023. “The Danger of ‘Make-Believe’ Orthodoxy.” _ChurchLeaders_ (blog). February 21, 2023. [https://churchleaders.com/voices/exchange/445286-the-danger-of-make-believe-orthodoxy.html](https://churchleaders.com/voices/exchange/445286-the-danger-of-make-believe-orthodoxy.html).
 

@@ -53,9 +53,6 @@ publish: true
 modified: 2026-11-16T02:05:48.936Z
 ---
 
-# Rare Leadership
-Links: [Amazon.com Link](https://smile.amazon.com/Rare-Leadership-Uncommon-Increasing-Engagement/dp/0802414540/ref=sr_1_1?dchild=1&keywords=rare+leadership&qid=1608483388&sr=8-1)
-
 ## Bibliography
     Warner, Marcus, and Jim Wilder. 2016. _Rare Leadership: 4 Uncommon Habits For Increasing Trust, Joy, and Engagement in the People You Lead_. Moody Publishers.
 

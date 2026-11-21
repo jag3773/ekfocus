@@ -30,8 +30,6 @@ publish: true
 modified: 2026-11-16T01:40:49.746Z
 ---
 
-# Exegesis and hermeneutics
-
 ## Bibliography
     Vanhoozer, Kevin J. 2000. “Exegesis and Hermeneutics.” In _New Dictionary of Biblical Theology_, 52–64. IVP Reference Collection. [https://www.academia.edu/1328488/Exegesis_and_hermeneutics](https://www.academia.edu/1328488/Exegesis_and_hermeneutics).
 

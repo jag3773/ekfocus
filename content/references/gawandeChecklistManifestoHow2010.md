@@ -30,8 +30,6 @@ publish: true
 modified: 2026-11-17T23:11:55.933Z
 ---
 
-# The checklist manifesto
-
 ## Bibliography
     Gawande, Atul. 2010. _The Checklist Manifesto: How to Get Things Right_. 1. ed. A Metropolitan Book. New York, NY: Picador.
 

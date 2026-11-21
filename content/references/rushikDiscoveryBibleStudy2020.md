@@ -59,8 +59,6 @@ publish: true
 modified: 2026-11-16T01:40:34.908Z
 ---
 
-# Discovery Bible Study Facilitators Guide
-
 ## Bibliography
     Rushik, JR. 2020. “Discovery Bible Study Facilitators Guide.” 1000+ Churches. [https://1000-Churches.com](https://1000-Churches.com).
 

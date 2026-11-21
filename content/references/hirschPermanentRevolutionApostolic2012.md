@@ -64,8 +64,6 @@ publish: true
 modified: 2026-11-15T19:37:27.715Z
 ---
 
-# The permanent revolution
-
 ## Bibliography
     Hirsch, Alan, Tim Catchim, and Mike Breen. 2012. _The Permanent Revolution: Apostolic Imagination and Practice for the 21st Century Church_. 1st ed. Jossey-Bass Leadership Network Series 57. San Francisco: Jossey-Bass.
 

@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-18T02:53:07.129Z
 ---
 
-# The treasure principle
-
 ## Bibliography
     Alcorn, Randy C. 2005. _The Treasure Principle: [Unlocking the Secret of Joyful Giving_. Sisters, Or.: Multnomah Publishers.
 

@@ -25,8 +25,6 @@ publish: true
 modified: 2026-11-17T22:42:26.570Z
 ---
 
-# New Testament exegesis
-
 ## Bibliography
     Fee, Gordon D. 2002. _New Testament Exegesis: A Handbook for Students and Pastors_. 3rd ed, 4. pr. Louisville, Ky: Westminster John Knox Press.
 

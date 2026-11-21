@@ -19,9 +19,6 @@ publish: true
 modified: 2026-11-15T19:37:25.360Z
 ---
 
-# Romans
-Links: [Amazon.com Link](https://smile.amazon.com/Romans-Tyndale-Testament-Commentaries-Book-ebook/dp/B016LEOZ6S/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1622849348&sr=8-2)
-
 ## Bibliography
     Bruce, F. F. 2014. _Romans_. IVP Academic.
 

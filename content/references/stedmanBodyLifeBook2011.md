@@ -62,9 +62,6 @@ publish: true
 modified: 2026-11-16T01:40:42.778Z
 ---
 
-# Body Life
-Links: [Amazon.com Link](https://smile.amazon.com/Body-Life-Inspired-Churchs-Meaning-ebook/dp/B0052NUKKU/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1622811747&sr=1-1)
-
 ## Bibliography
     Stedman, Ray C. 2011. _Body Life: The Book That Inspired a Return to the Church’s Real Meaning and Mission_. Discovery House.
 

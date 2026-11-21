@@ -33,8 +33,6 @@ publish: true
 modified: 2026-11-17T23:34:02.492Z
 ---
 
-# The goal
-
 ## Bibliography
     Goldratt, Eliyahu M., and Jeff Cox. 2004. _The Goal: A Process of Ongoing Improvement_. 3., rev. Ed., 20. anniversary ed. Great Barrington, Mass: North River Press.
 

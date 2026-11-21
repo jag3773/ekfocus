@@ -19,8 +19,6 @@ publish: true
 modified: 2026-11-18T02:45:57.938Z
 ---
 
-# Why Meet in Homes? - Christ Fellowship of Kansas City
-
 ## Metadata
 
 * Authors:: [[Jordan Hasty]]
@@ -32,5 +30,3 @@ modified: 2026-11-18T02:45:57.938Z
 ## Abstract
 
 Everyone would expect a new church to begin by meeting in a home. A group consisting of only ten or twenty people would not need a larger meeting place, and the costs involved in buying or renting any sort of building would be prohibitive. So when we were a new…
-
-

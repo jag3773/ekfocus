@@ -23,9 +23,6 @@ publish: true
 modified: 2026-11-18T02:49:49.804Z
 ---
 
-# An annotated answer key to Alger Johns's "A short grammar of biblical Aramaic"
-Links: [Amazon.com Link](https://smile.amazon.com/Short-Grammar-Biblical-Aramaic-Annotated/dp/1883925436/ref=sr_1_1?dchild=1&keywords=A+Short+Grammar+of+Biblical+Aramaic%3A+An+Annotated+Answer+Key+to+Alger+Johns%27s&qid=1608517246&sr=8-1)
-
 ## Bibliography
     Jumper, James N, and Alger F Johns. 2003. _An Annotated Answer Key to Alger Johns’s “A Short Grammar of Biblical Aramaic.”_ Berrien Springs, Mich: Andrews University Press.
 

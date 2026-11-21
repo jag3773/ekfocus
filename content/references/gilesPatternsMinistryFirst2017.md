@@ -30,9 +30,6 @@ publish: true
 modified: 2026-11-18T02:44:01.938Z
 ---
 
-# Patterns of Ministry among the First Christians
-Links: [Amazon.com Link](https://smile.amazon.com/Patterns-Ministry-among-First-Christians-ebook/dp/B0748GN1D2/ref=sr_1_1?dchild=1&keywords=patterns+of+ministry+among+the&qid=1608483579&sr=8-1)
-
 ## Bibliography
     Giles, Kevin. 2017. _Patterns of Ministry among the First Christians: Second Edition, Revised and Enlarged_. Cascade Books, an Imprint of Wipf and Stock Publishers.
 

@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T22:46:33.684Z
 ---
 
-# Old Testament exegesis
-
 ## Bibliography
     Stuart, Douglas K. 2009. _Old Testament Exegesis: A Handbook for Students and Pastors_. [http://search.ebscohost.com/login.aspx?direct=true&scope=site&db=nlebk&db=nlabk&AN=478902](http://search.ebscohost.com/login.aspx?direct=true&scope=site&db=nlebk&db=nlabk&AN=478902).
 

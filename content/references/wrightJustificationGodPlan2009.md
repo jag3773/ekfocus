@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-18T00:00:28.981Z
 ---
 
-# Justification
-
 ## Bibliography
     Wright, N. T. 2009. _Justification: God’s Plan and Paul’s Vision_. London: SPCK.
 

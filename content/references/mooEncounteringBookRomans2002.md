@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:33:45.696Z
 ---
 
-# Encountering the book of Romans
-
 ## Bibliography
     Moo, Douglas J. 2002. _Encountering the Book of Romans: A Theological Survey_. Encountering Biblical Studies. Grand Rapids, Mich: Baker Academic.
 

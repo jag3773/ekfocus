@@ -18,8 +18,6 @@ publish: true
 modified: 2026-11-17T23:33:19.506Z
 ---
 
-# No One Is Prepared for Hagfish Slime
-
 ## Metadata
 
 * Authors:: [[Ed Yong]]
@@ -31,5 +29,3 @@ modified: 2026-11-17T23:33:19.506Z
 ## Abstract
 
 It expands by 10,000 times in a fraction of a second, it’s 100,000 times softer than Jell-O, and it fends off sharks and Priuses alike.
-
-

@@ -61,9 +61,6 @@ publish: true
 modified: 2026-11-17T22:08:50.579Z
 ---
 
-# Venal Dogmata
-Links: [Amazon.com Link](https://smile.amazon.com/Venal-Dogmata-Parable-Future-Church/dp/1624240399/ref=sr_1_2?crid=1RJFZXOB0952O&dchild=1&keywords=venal+dogmata+a+parable+of+the+future+church&qid=1608819325&sprefix=venal+dogm%2Caps%2C200&sr=8-2)
-
 ## Bibliography
     Christopherson, Jeff, and Alan Hirsch. 2020. _Venal Dogmata: A Parable of the Future Church_. Exponential.
 

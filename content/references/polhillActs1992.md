@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:32:50.424Z
 ---
 
-# Acts
-
 ## Bibliography
     Polhill, John B. 1992. _Acts_. The New American Commentary, v. 26. Nashville, Tenn: Broadman Press.
 

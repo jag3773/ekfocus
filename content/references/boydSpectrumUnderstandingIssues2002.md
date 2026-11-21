@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T22:47:26.943Z
 ---
 
-# Across the spectrum
-
 ## Bibliography
     Boyd, Gregory A, and Paul R Eddy. 2002. _Across the Spectrum: Understanding Issues in Evangelical Theology_. Grand Rapids, Mich.: Baker Academic.
 

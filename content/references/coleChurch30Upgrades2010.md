@@ -63,9 +63,6 @@ publish: true
 modified: 2026-11-16T01:39:21.465Z
 ---
 
-# Church 3.0
-Links: [Amazon.com Link](https://www.amazon.com/Church-3-0-Upgrades-Jossey-Bass-Leadership-ebook/dp/B00362XKYC/ref=sr_1_3?crid=2KHJCFWH9H30U&keywords=neil+cole&qid=1693655690&sprefix=neil+col%2Caps%2C131&sr=8-3)
-
 ## Bibliography
     Cole, Neil, and Francis Chan. 2010. _Church 3.0: Upgrades for the Future of the Church_. 1st edition. Wiley.
 

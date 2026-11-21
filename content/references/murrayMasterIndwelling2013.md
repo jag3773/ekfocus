@@ -20,8 +20,6 @@ publish: true
 modified: 2026-11-17T23:44:25.947Z
 ---
 
-# The Master's Indwelling
-
 ## Metadata
 
 * Authors:: [[Andrew Murray]]

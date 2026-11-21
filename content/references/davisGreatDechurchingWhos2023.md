@@ -61,9 +61,6 @@ publish: true
 modified: 2026-11-15T19:37:26.042Z
 ---
 
-# The Great Dechurching
-Links: [Amazon.com Link](https://www.amazon.com/Great-Dechurching-Leaving-Going-Bring-ebook/dp/B0BN19KT5M/ref=sr_1_1?crid=28ODLUD7NY7KB&keywords=the+great+dechurching+jim+davis&qid=1700618507&sprefix=great+dechur%2Caps%2C128&sr=8-1)
-
 ## Bibliography
     Davis, Jim, Michael Graham, Ryan P. Burge, and Collin Hansen. 2023. _The Great Dechurching: Who’s Leaving, Why Are They Going, and What Will It Take to Bring Them Back?_ Zondervan.
 

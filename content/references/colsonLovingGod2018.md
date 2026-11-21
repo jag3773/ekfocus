@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T22:48:57.535Z
 ---
 
-# Loving God
-
 ## Bibliography
     Colson, Charles W. 2018. _Loving God_. Grand Rapids, Mich.: Zondervan Pub. House.
 

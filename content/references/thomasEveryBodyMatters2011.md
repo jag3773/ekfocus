@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:12:34.359Z
 ---
 
-# Every body matters
-
 ## Bibliography
     Thomas, Gary. 2011. _Every Body Matters: Strengthening Your Body to Strengthen Your Soul_. Grand Rapids, Mich: Zondervan.
 

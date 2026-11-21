@@ -30,8 +30,6 @@ publish: true
 modified: 2026-11-17T22:52:28.671Z
 ---
 
-# Leadership, Leader and Command Philosophies: What’s the Difference, Why Does It Matter?
-
 ## Bibliography
     Thomas, Ted A., and Gregg M. Haley. 2018. “Leadership, Leader and Command Philosophies: What’s the Difference, Why Does It Matter?” _Armor_ Fall 2018. [https://www.benning.army.mil/armor/eARMOR/content/issues/2018/Fall/](https://www.benning.army.mil/armor/eARMOR/content/issues/2018/Fall/).
 

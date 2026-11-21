@@ -25,8 +25,6 @@ publish: true
 modified: 2026-11-17T23:11:12.471Z
 ---
 
-# Handbook of biblical criticism
-
 ## Bibliography
     Soulen, Richard N., and R. Kendall Soulen. 2001. _Handbook of Biblical Criticism_. 3rd ed., rev.Expanded. Louisville, Ky: Westminster John Knox Press.
 

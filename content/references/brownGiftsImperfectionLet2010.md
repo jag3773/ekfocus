@@ -18,8 +18,6 @@ publish: true
 modified: 2026-11-15T19:37:25.342Z
 ---
 
-# The gifts of imperfection
-
 ## Bibliography
     Brown, C. Brené. 2010. _The Gifts of Imperfection: Let Go of Who You Think You’re Supposed to Be and Embrace Who You Are_. Center City, Minn. : Hazelden Publishing.
 

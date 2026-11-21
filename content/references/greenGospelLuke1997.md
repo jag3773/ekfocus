@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:13:02.277Z
 ---
 
-# The Gospel of Luke
-
 ## Bibliography
     Green, Joel B. 1997. _The Gospel of Luke_. The New International Commentary on the New Testament. Grand Rapids, Mich: W.B. Eerdmans Pub. Co.
 

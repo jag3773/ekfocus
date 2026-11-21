@@ -29,8 +29,6 @@ publish: true
 modified: 2026-11-17T22:40:10.470Z
 ---
 
-# Biblical Hebrew
-
 ## Bibliography
     Hoffer, Vicki, and Bonnie Pedrotti Kittel. 2005. _Biblical Hebrew: Supplement for Enhanced Comprehension_. Yale Language Series. New Haven: Yale University Press.
 

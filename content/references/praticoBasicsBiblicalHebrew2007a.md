@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T23:14:11.585Z
 ---
 
-# Basics of biblical Hebrew workbook
-
 ## Bibliography
     Pratico, Gary Davis, and Miles V Van Pelt. 2007. _Basics of Biblical Hebrew Workbook_. Grand Rapids, Mich.: Zondervan.
 

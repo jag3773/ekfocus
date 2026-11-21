@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-18T00:10:40.853Z
 ---
 
-# Intergenerational Leadership
-
 ## Bibliography
     Vos, Michael. 2023. “Intergenerational Leadership.” BILD International.
 

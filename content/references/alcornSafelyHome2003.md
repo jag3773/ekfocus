@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-18T02:53:08.083Z
 ---
 
-# Safely home
-
 ## Bibliography
     Alcorn, Randy C. 2003. _Safely Home_. Carol Stream, IL: Tyndale House Publishers.
 

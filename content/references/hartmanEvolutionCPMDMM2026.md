@@ -20,8 +20,6 @@ publish: true
 modified: 2026-11-16T01:39:49.545Z
 ---
 
-# Evolution of CPM/DMM Thought
-
 ## Bibliography
     Hartman, Cory. 2026. “Evolution of CPM/DMM Thought.” January.
 

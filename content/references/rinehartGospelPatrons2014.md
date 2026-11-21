@@ -29,9 +29,6 @@ publish: true
 modified: 2026-11-17T23:58:13.954Z
 ---
 
-# Gospel Patrons
-Links: [Amazon.com Link](https://smile.amazon.com/Gospel-Patrons-John-Rinehart-ebook/dp/B00HR6NANE/ref=sr_1_1?crid=1PTU65TSLB1IY&keywords=gospel+patrons&qid=1650503532&s=digital-text&sprefix=gospel+patrons%2Cdigital-text%2C108&sr=1-1)
-
 ## Bibliography
     Rinehart, John. 2014. _Gospel Patrons_. Reclaimed Publishing.
 

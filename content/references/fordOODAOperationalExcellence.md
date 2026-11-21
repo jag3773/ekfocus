@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-17T23:31:01.156Z
 ---
 
-# OODA for operational excellence with Ben Ford (Ship It! #4)
-
 ## Bibliography
     Ford, Ben, and Gerhard Lazu. n.d. “OODA for Operational Excellence with Ben Ford (Ship It! #4).” Accessed June 14, 2021. [https://changelog.com/shipit/4](https://changelog.com/shipit/4).
 

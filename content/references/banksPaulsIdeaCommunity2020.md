@@ -57,9 +57,6 @@ publish: true
 modified: 2026-11-15T19:37:24.716Z
 ---
 
-# Paul’s Idea of Community
-Links: [Amazon.com Link](https://www.amazon.com/Pauls-Idea-Community-Culture-Churches/dp/1540961753/ref=sr_1_2?dchild=1&keywords=paul%27s+idea+of+community&qid=1619131171&sr=8-2)
-
 ## Bibliography
     Banks. 2020. _Paul’s Idea of Community_. 3rd edition. Grand Rapids, MI: Baker Academic.
 

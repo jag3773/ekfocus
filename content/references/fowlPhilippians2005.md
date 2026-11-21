@@ -20,9 +20,6 @@ publish: true
 modified: 2026-11-15T19:37:26.744Z
 ---
 
-# Philippians
-Links: [Amazon.com Link](https://www.amazon.com/Philippians-Two-Horizons-Testament-Commentary/dp/0802825516)
-
 ## Bibliography
     Fowl, Stephen E. 2005. _Philippians_. Wm. B. Eerdmans Publishing Co.
 

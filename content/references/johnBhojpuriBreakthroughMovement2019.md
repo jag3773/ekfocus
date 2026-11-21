@@ -64,9 +64,6 @@ publish: true
 modified: 2026-11-16T01:39:56.168Z
 ---
 
-# Bhojpuri Breakthrough
-Links: [Amazon.com Link](https://www.amazon.com/Bhojpuri-Breakthrough-Movement-Keeps-Multiplying-ebook/dp/B07SBPV5KY)
-
 ## Bibliography
     John, Victor, Stan Parks, and Dave Coles. 2019. _Bhojpuri Breakthrough: A Movement That Keeps Multiplying_. WIGTake Resources.
 

@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T23:33:06.439Z
 ---
 
-# Four views on moving beyond the Bible to theology
-
 ## Bibliography
     Meadors, Gary T., and Walter Christian Kaiser, eds. 2009. _Four Views on Moving beyond the Bible to Theology_. Counterpoints Bible & Theology. Grand Rapids, Mich: Zondervan.
 

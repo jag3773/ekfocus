@@ -25,9 +25,6 @@ publish: true
 modified: 2026-11-17T22:09:35.287Z
 ---
 
-# The Twelve Chronicles of the Apostles
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0CQS2TXZH/ref=kinw_myk_ro_title)
-
 ## Bibliography
     Kendall, Eric. 2023. _The Twelve Chronicles of the Apostles_. Soul Fuel Publishing.
 

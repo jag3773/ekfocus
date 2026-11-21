@@ -16,8 +16,6 @@ publish: true
 modified: 2026-11-15T19:37:31.498Z
 ---
 
-# Commentary on Romans
-
 ## Bibliography
     Theodoret, of Cyrus. c425. _Commentary on Romans_. [https://librivox.org/commentary-on-romans-by-theodoret-of-cyrus/](https://librivox.org/commentary-on-romans-by-theodoret-of-cyrus/).
 

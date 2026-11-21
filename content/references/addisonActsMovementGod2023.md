@@ -26,9 +26,6 @@ publish: true
 modified: 2026-11-17T22:16:07.004Z
 ---
 
-# Acts and the Movement of God
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0C4RN6JMY/ref=kinw_myk_ro_title)
-
 ## Bibliography
     Addison, Steve, and Peyton Jones. 2023. _Acts and the Movement of God: From Jerusalem to the Ends of the Earth_. 100 Movements Publishing.
 

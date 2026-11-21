@@ -22,9 +22,6 @@ publish: true
 modified: 2026-11-16T01:39:23.434Z
 ---
 
-# Story or Die
-Links: [Amazon.com Link](https://www.amazon.com/Story-Die-Science-Persuade-Business-ebook/dp/B089S7DT47/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
-
 ## Bibliography
     Cron, Lisa. 2021. _Story or Die: How to Use Brain Science to Engage, Persuade, and Change Minds in Business and in Life_. Ten Speed Press.
 

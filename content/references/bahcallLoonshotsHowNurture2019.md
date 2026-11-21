@@ -39,8 +39,6 @@ publish: true
 modified: 2026-11-17T22:52:27.147Z
 ---
 
-# Loonshots
-
 ## Bibliography
     Bahcall, Safi. 2019. _Loonshots: how to nurture the crazy ideas that win wars, cure diseases, and transform industries_. Bincy.
 

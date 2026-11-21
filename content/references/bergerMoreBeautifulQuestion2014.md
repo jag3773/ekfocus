@@ -32,9 +32,6 @@ publish: true
 modified: 2026-11-17T23:35:06.683Z
 ---
 
-# A More Beautiful Question
-Links: [Amazon.com Link](https://www.amazon.com/More-Beautiful-Question-Inquiry-Breakthrough-ebook/dp/B00GC53AG8/ref=sr_1_1?crid=1EXI6G87767IN&keywords=more+beautiful+question&qid=1648070602&s=digital-text&sprefix=more+beautiful+question%2Cdigital-text%2C93&sr=1-1)
-
 ## Bibliography
     Berger, Warren. 2014. _A More Beautiful Question: The Power of Inquiry to Spark Breakthrough Ideas_. 1st edition. Bloomsbury USA.
 

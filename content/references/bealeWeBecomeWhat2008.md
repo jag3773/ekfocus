@@ -72,8 +72,6 @@ publish: true
 modified: 2026-11-17T22:08:57.000Z
 ---
 
-# We become what we worship
-
 ## Bibliography
     Beale, G. K. 2008. _We Become What We Worship: A Biblical Theology of Idolatry_. Downers Grove, Ill. : Nottingham, England: IVP Academic ; Apollos.
 

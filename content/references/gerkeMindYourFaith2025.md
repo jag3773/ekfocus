@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T22:46:49.058Z
 ---
 
-# Mind Your Faith Outline
-
 ## Bibliography
     Gerke, Damian. 2025. “Mind Your Faith Outline.” June 22.
 

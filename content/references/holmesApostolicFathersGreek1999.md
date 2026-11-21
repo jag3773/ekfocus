@@ -34,8 +34,6 @@ publish: true
 modified: 2026-11-17T23:29:48.404Z
 ---
 
-# The Apostolic Fathers
-
 ## Bibliography
     Holmes, Michael W., ed. 1999. _The Apostolic Fathers: Greek Texts and English Translations_. Updated ed. Grand Rapids, Mich: Baker Books.
 

@@ -25,9 +25,6 @@ publish: true
 modified: 2026-11-18T02:52:08.905Z
 ---
 
-# The Challenge of Acts
-Links: [Amazon.com Link](https://www.amazon.com/Challenge-Acts-Rediscovering-What-Church-ebook/dp/B0D8VLCH9J/ref=tmm_kin_swatch_0)
-
 ## Bibliography
     Wright, N. T. 2024. _The Challenge of Acts: Rediscovering What the Church Was and Is_. Zondervan Academic.
 

@@ -18,3 +18,9 @@ ingested: 2026-11-14
 publish: true
 modified: 2026-11-14T20:30:53.021Z
 ---
+
+[[William D. Mounce]]. Thomas Nelson Inc, 2000.
+
+The WBC is the best-selling multi-volume commentary series in the market today. WBC authors are all experts in their field and skillfully bring the text to meaning through careful exegesis and exposition. Each WBC contributor creates his own translation based on the best texts and literature available. The WBC has the largest bibliography of any commentary.
+
+[Source](https://www.goodreads.com/book/show/313816.Pastoral_Epistles)

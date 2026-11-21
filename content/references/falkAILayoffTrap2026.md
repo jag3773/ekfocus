@@ -28,8 +28,6 @@ publish: true
 modified: 2026-11-17T23:11:58.636Z
 ---
 
-# The AI Layoff Trap
-
 ## Bibliography
     Falk, Brett Hemenway, and Gerry Tsoukalas. 2026. “The AI Layoff Trap.” arXiv:2603.20617. Preprint, arXiv, March 21. [https://doi.org/10.48550/arXiv.2603.20617](https://doi.org/10.48550/arXiv.2603.20617).
 

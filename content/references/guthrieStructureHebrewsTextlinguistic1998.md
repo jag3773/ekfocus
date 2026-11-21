@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-18T02:47:31.673Z
 ---
 
-# The structure of Hebrews
-
 ## Bibliography
     Guthrie, George H. 1998. _The Structure of Hebrews: A Text-Linguistic Analysis_.
 

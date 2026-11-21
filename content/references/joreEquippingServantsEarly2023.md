@@ -39,8 +39,6 @@ publish: true
 modified: 2026-11-17T22:47:22.701Z
 ---
 
-# The Equipping Servants of the Early Church
-
 ## Bibliography
     Jore, Tim. 2023. “The Equipping Servants of the Early Church.” November. [https://figshare.com/articles/preprint/The_Equipping_Servants_of_the_Early_Church/24542407](https://figshare.com/articles/preprint/The_Equipping_Servants_of_the_Early_Church/24542407).
 

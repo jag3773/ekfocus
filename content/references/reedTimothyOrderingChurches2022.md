@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-16T01:40:30.513Z
 ---
 
-# 1 Timothy: Ordering the Churches as Households of God
-
 ## Bibliography
     Reed, Jeff. 2022. _1 Timothy: Ordering the Churches as Households of God_. Mastering the Scriptures.
 

@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T22:47:03.613Z
 ---
 
-# Interpreting the New Testament
-
 ## Bibliography
     Black, David Alan, and David S Dockery. 2001. _Interpreting the New Testament: Essays on Methods and Issues_. Nashville (Tenn.): Broadman & Holman.
 

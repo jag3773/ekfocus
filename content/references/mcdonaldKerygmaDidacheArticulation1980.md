@@ -38,8 +38,6 @@ publish: true
 modified: 2026-11-15T19:37:29.268Z
 ---
 
-# Kerygma and Didache
-
 ## Bibliography
     McDonald, James I. H. 1980. _Kerygma and Didache: The Articulation and Structure of the Earliest Christian Message_. Society for New Testament Studies Monograph Series. Cambridge: Cambridge University Press. [https://doi.org/10.1017/CBO9780511520419](https://doi.org/10.1017/CBO9780511520419).
 

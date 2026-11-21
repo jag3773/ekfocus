@@ -27,9 +27,6 @@ publish: true
 modified: 2026-11-16T01:39:53.731Z
 ---
 
-# The Clash of Civilizations and the Remaking of World Order
-Links: [Amazon.com Link](https://www.amazon.com/Clash-Civilizations-Remaking-World-Order-ebook/dp/B000R1BAH4/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1691510425&sr=8-1)
-
 ## Bibliography
     Huntington, Samuel P. 2007. _The Clash of Civilizations and the Remaking of World Order_. Simon & Schuster.
 

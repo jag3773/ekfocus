@@ -20,8 +20,6 @@ publish: true
 modified: 2026-11-15T19:37:26.285Z
 ---
 
-# Growing in the life of faith
-
 ## Bibliography
     Dykstra, Craig Richard, Dorothy C Bass, and Westminster John Knox Press. 2005. _Growing in the Life of Faith: Education and Christian Practices_. Louisville; London: Westminster John Knox Press.
 

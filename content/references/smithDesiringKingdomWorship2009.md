@@ -36,8 +36,6 @@ publish: true
 modified: 2026-11-18T00:02:23.236Z
 ---
 
-# Desiring the kingdom
-
 ## Bibliography
     Smith, James K. A. 2009. _Desiring the Kingdom: Worship, Worldview, and Cultural Formation_. Volume 1 of Cultural Liturgies. Grand Rapids, Mich: Baker Academic.
 

@@ -19,8 +19,6 @@ publish: true
 modified: 2026-11-15T19:37:26.642Z
 ---
 
-# Called to teach
-
 ## Bibliography
     Ferguson, Duncan S, and William J Weston. 2003. _Called to Teach: The Vocation of the Presbyterian Educator_. Louisville, Ky.: Geneva Press.
 

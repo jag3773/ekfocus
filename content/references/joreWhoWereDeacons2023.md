@@ -29,8 +29,6 @@ publish: true
 modified: 2026-11-18T00:10:18.042Z
 ---
 
-# Who Were the Deacons in the New Testament: Draft 1
-
 ## Bibliography
     Jore, Tim. 2023. “Who Were the Deacons in the New Testament: Draft 1.”
 

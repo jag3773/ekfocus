@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-17T23:13:27.222Z
 ---
 
-# Greek grammar beyond the basics
-
 ## Bibliography
     Wallace, Daniel B. 2008. _Greek Grammar beyond the Basics: An Exegetical Syntax of the New Testament_. Grand Rapids, Mich.: Zondervan.
 

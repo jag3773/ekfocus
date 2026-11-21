@@ -25,8 +25,6 @@ publish: true
 modified: 2026-11-17T22:15:34.988Z
 ---
 
-# The Church's Drift
-
 ## Bibliography
     Gerke, Damian. 2026. “The Church’s Drift.” February 9. [https://www.follow2lead.life/p/the-churchs-drift](https://www.follow2lead.life/p/the-churchs-drift).
 

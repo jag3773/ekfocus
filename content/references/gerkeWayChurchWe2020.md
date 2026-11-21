@@ -80,9 +80,6 @@ publish: true
 modified: 2026-11-17T22:22:26.039Z
 ---
 
-# In the Way
-Links: [Amazon.com Link](https://www.amazon.com/Way-Church-Discipleship-Movement-Again-ebook/dp/B08NCDCZ9M/ref=sr_1_1?dchild=1&keywords=in+the+way&qid=1622133926&s=digital-text&sr=1-1)
-
 ## Bibliography
     Gerke, Damian, and Curtis Sergeant. 2020. _In the Way: Church As We Know It Can Be a Discipleship Movement_.
 

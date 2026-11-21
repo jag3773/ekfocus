@@ -19,8 +19,6 @@ publish: true
 modified: 2026-11-17T23:10:08.445Z
 ---
 
-# Sanctification
-
 ## Bibliography
     Riccardi, Michael. 2015. _Sanctification: The Christian’s Pursuit of God-given Holiness_. Sun Valley, CA: Grace Books.
 

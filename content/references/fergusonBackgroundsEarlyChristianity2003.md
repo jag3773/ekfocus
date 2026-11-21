@@ -26,14 +26,9 @@ publish: true
 modified: 2026-11-17T23:15:09.769Z
 ---
 
-# Backgrounds of early Christianity
-
 ## Metadata
 
 * Authors:: [[Everett Ferguson]]
 * Cite key:: fergusonBackgroundsEarlyChristianity2003
 * Tags:: #Philosophy, #Christianity, #History, #Origin, #Judaism, #Rome, #Own, #Post-exilic-ca-586-BC-210-AD, #Republic-ca-510-30-BC
 * Topics:: [[Read]]
-
-
-

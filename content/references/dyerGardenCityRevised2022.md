@@ -28,9 +28,6 @@ publish: true
 modified: 2026-11-17T22:20:52.117Z
 ---
 
-# From the Garden to the City, revised edition
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0B5B8P2S2?&linkCode=ll1&tag=donteatthefruit-20&linkId=98523b9a209c43f36969fb6c8f20865e&language=en_US&ref_=as_li_ss_tl)
-
 ## Bibliography
     Dyer, John. 2022. _From the Garden to the City, Revised Edition_. Kregel Publications.
 

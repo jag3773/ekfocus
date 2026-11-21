@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-17T23:58:32.536Z
 ---
 
-# Living with a Zettelkasten | Blay
-
 ## Bibliography
     Eriksson, Magnus. 2015. “Living with a Zettelkasten | Blay.” June 21, 2015. [https://omxi.se/2015-06-21-living-with-a-zettelkasten.html](https://omxi.se/2015-06-21-living-with-a-zettelkasten.html).
 

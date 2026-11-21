@@ -26,8 +26,6 @@ publish: true
 modified: 2026-11-17T22:13:57.924Z
 ---
 
-# Contagious disciple-making
-
 ## Bibliography
     Watson, David L., and Paul D. Watson. 2014. _Contagious Disciple-Making: Leading Others on a Journey of Discovery_. Nashville, Tennessee: Thomas Nelson.
 

@@ -27,9 +27,6 @@ publish: true
 modified: 2026-11-17T22:10:47.206Z
 ---
 
-# The Return of Oral Hermeneutics
-Links: [Amazon.com Link](https://www.amazon.com/Return-Oral-Hermeneutics-First-Century-Christianity-ebook/dp/B089B458MK/ref=sr_1_1?crid=BM0TQ611UBQG&dib=eyJ2IjoiMSJ9.GSu5lP9LhOO99pvCvrgRXmwLf5xXrNH0WkzaT91TRG4.Av6xK2eht0IDh5Vmn_Y8IWx2RkeKpfbXdFBlqUgr0jE&dib_tag=se&keywords=the+return+of+oral+hermeneutics&qid=1730404418&sprefix=the+return+of+oral%2Caps%2C116&sr=8-1)
-
 ## Bibliography
     Steffen, Tom, William Bjoraker, and R. Daniel Shaw. 2020. _The Return of Oral Hermeneutics: As Good Today as It Was for the Hebrew Bible and First-Century Christianity_. Wipf and Stock Publishers.
 

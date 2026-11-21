@@ -32,9 +32,6 @@ publish: true
 modified: 2026-11-17T23:43:19.795Z
 ---
 
-# The Scout Mindset
-Links: [Amazon.com Link](https://www.amazon.com/Scout-Mindset-People-Things-Clearly-ebook/dp/B07L2HQ26K/ref=sr_1_1?crid=33REILBIG2V97&keywords=scout+mindset+julia+galef&qid=1700857301&sprefix=scout+mind%2Caps%2C143&sr=8-1)
-
 ## Bibliography
     Galef, Julia. 2021. _The Scout Mindset: Why Some People See Things Clearly and Others Don’t_. Portfolio.
 

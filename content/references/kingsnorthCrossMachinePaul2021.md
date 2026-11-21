@@ -26,8 +26,6 @@ publish: true
 modified: 2026-11-17T22:49:39.672Z
 ---
 
-# The Cross and the Machine | Paul Kingsnorth
-
 ## Bibliography
     Kingsnorth, Paul. 2021. “The Cross and the Machine | Paul Kingsnorth.” First Things. June 1, 2021. [https://www.firstthings.com/article/2021/06/the-cross-and-the-machine](https://www.firstthings.com/article/2021/06/the-cross-and-the-machine).
 

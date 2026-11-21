@@ -59,9 +59,6 @@ publish: true
 modified: 2026-11-15T19:37:24.711Z
 ---
 
-# Going to Church in the First Century
-Links: [Amazon.com Link](https://www.amazon.com/Going-Church-First-Century-Robert/dp/0940232375/ref=sr_1_1?dchild=1&keywords=going+to+church+in+the+first+century&qid=1617557497&s=books&sr=1-1)
-
 ## Bibliography
     Banks, Robert. 1990. _Going to Church in the First Century_. 2nd edition. Jacksonville, Fla.: Seedsowers Christian Books Publishing.
 

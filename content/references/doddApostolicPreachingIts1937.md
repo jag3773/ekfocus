@@ -63,8 +63,6 @@ publish: true
 modified: 2026-11-16T01:39:26.247Z
 ---
 
-# The apostolic preaching and its developments
-
 ## Bibliography
     Dodd, C. H. (Charles Harold). 1937. _The Apostolic Preaching and Its Developments_. Chicago, New York, Willett, Clark & company. [http://archive.org/details/apostolicpreachi00dodd](http://archive.org/details/apostolicpreachi00dodd).
 

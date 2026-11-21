@@ -29,8 +29,6 @@ publish: true
 modified: 2026-11-17T22:47:24.878Z
 ---
 
-# Understanding the Church and Her Mission
-
 ## Bibliography
     Jore, Tim. 2025. “Understanding the Church and Her Mission: An Overview of the Model Depicted in the New Testament.” Preprint, Figshare, February. [https://doi.org/10.6084/m9.figshare.28230137](https://doi.org/10.6084/m9.figshare.28230137).
 

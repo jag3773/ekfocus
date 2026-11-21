@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T23:32:50.400Z
 ---
 
-# Don't waste your life
-
 ## Bibliography
     Piper, John. 2003. _Don’t Waste Your Life_. Wheaton, Ill: Crossway Books.
 

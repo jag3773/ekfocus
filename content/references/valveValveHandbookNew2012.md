@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T22:55:19.927Z
 ---
 
-# Valve: Handbook for New Employees
-
 ## Bibliography
     Valve. 2012. _Valve: Handbook for New Employees_. Valve Press. [https://www.goodreads.com/work/best_book/19230985-valve-handbook-for-new-employees](https://www.goodreads.com/work/best_book/19230985-valve-handbook-for-new-employees).
 

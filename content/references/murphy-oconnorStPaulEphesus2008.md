@@ -49,8 +49,6 @@ publish: true
 modified: 2026-11-18T02:47:31.675Z
 ---
 
-# St. Paul's Ephesus
-
 ## Bibliography
     Murphy-O’Connor, J. 2008. _St. Paul’s Ephesus: Texts and Archaeology_. Collegeville, Minn: Liturgical Press.
 

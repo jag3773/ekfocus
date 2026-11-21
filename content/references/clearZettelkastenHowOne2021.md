@@ -20,8 +20,6 @@ publish: true
 modified: 2026-11-16T01:39:20.779Z
 ---
 
-# Zettelkasten — How One German Scholar Was So Freakishly Productive
-
 ## Bibliography
     Clear, David B. 2021. “Zettelkasten — How One German Scholar Was So Freakishly Productive.” Medium. January 17, 2021. [https://writingcooperative.com/zettelkasten-how-one-german-scholar-was-so-freakishly-productive-997e4e0ca125](https://writingcooperative.com/zettelkasten-how-one-german-scholar-was-so-freakishly-productive-997e4e0ca125).
 

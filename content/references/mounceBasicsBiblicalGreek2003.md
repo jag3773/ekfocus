@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T23:11:02.815Z
 ---
 
-# Basics of biblical greek workbook
-
 ## Bibliography
     Mounce, William D. 2003. _Basics of Biblical Greek Workbook_. Grand Rapids, Michigan: Zondervan.
 

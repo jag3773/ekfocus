@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-18T00:09:52.969Z
 ---
 
-# A Study of the Church and Her Leaders
-
 ## Bibliography
     Jore, Tim. 2022. “A Study of the Church and Her Leaders.”
 

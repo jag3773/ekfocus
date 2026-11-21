@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T23:34:00.392Z
 ---
 
-# The essential Drucker
-
 ## Bibliography
     Drucker, Peter Ferdinand. 2003. _The Essential Drucker: The Best of Sixty Years of Peter Drucker’s Essential Writings on Management_. 1st Harper Business pbk. ed. New York: HarperBusiness.
 

@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-18T02:44:04.684Z
 ---
 
-# Loving the church--blessing the nations
-
 ## Bibliography
     Miley, George. 2003. _Loving the Church--Blessing the Nations: Pursuing the Role of Local Churches in Global Mission_. Waynesboro, GA: Authentic.
 

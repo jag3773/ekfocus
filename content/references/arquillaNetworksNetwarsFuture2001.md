@@ -37,8 +37,6 @@ publish: true
 modified: 2026-11-17T23:58:32.515Z
 ---
 
-# Networks and Netwars
-
 ## Bibliography
     Arquilla, John, and David Ronfeldt. 2001. _Networks and Netwars: The Future of Terror, Crime, and Militancy_. RAND Corporation. [https://www.rand.org/pubs/monograph_reports/MR1382.html](https://www.rand.org/pubs/monograph_reports/MR1382.html).
 

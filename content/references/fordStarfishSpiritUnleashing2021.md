@@ -68,9 +68,6 @@ publish: true
 modified: 2026-11-16T01:39:37.633Z
 ---
 
-# The Starfish and the Spirit
-Links: [Amazon.com Link](https://smile.amazon.com/Starfish-Spirit-Unleashing-Leadership-Organizations-ebook/dp/B07T8SDC2Z/ref=sr_1_1?dchild=1&keywords=starfish+and+the+spirit&qid=1632246650&sr=8-1)
-
 ## Bibliography
     Ford, Lance, Rob Wegner, Alan Hirsch, and Ori Brafman. 2021. _The Starfish and the Spirit: Unleashing the Leadership Potential of Churches and Organizations_. Zondervan.
 

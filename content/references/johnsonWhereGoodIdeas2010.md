@@ -28,8 +28,6 @@ publish: true
 modified: 2026-11-17T22:24:33.891Z
 ---
 
-# Where good ideas come from
-
 ## Bibliography
     Johnson, Steven. 2010. _Where Good Ideas Come from: The Natural History of Innovation_. New York: Riverhead Books.
 

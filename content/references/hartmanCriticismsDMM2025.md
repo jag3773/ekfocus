@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-16T01:39:49.436Z
 ---
 
-# Criticisms of DMM
-
 ## Bibliography
     Hartman, Cory. 2025. “Criticisms of DMM.” November. [https://docs.google.com/document/d/11NJK4E_AXNlOhpsilh9OyziXxQMEaILD/edit?rtpof=true&usp=drive_fs&usp=embed_facebook](https://docs.google.com/document/d/11NJK4E_AXNlOhpsilh9OyziXxQMEaILD/edit?rtpof=true&usp=drive_fs&usp=embed_facebook).
 

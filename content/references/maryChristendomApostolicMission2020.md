@@ -65,9 +65,6 @@ publish: true
 modified: 2026-11-16T01:40:14.931Z
 ---
 
-# From Christendom to Apostolic Mission
-Links: [Amazon.com Link](https://www.amazon.com/Christendom-Apostolic-Mission-Pastoral-Strategies-ebook/dp/B08B4SM488/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
-
 ## Bibliography
     Mary, University of, Prime Matters, and Monsignor James P. Shea. 2020. _From Christendom to Apostolic Mission: Pastoral Strategies for an Apostolic Age_. 1st edition. University of Mary Press.
 

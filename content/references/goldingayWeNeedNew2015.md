@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:10:24.904Z
 ---
 
-# Do we need the New Testament?
-
 ## Bibliography
     Goldingay, John. 2015. _Do We Need the New Testament? Letting the Old Testament Speak for Itself_. Downers Grove, Illinois: InterVarsity Press.
 

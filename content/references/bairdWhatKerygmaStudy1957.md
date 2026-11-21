@@ -38,8 +38,6 @@ publish: true
 modified: 2026-11-15T19:37:24.694Z
 ---
 
-# What Is the Kerygma?
-
 ## Bibliography
     Baird, William. 1957. “What Is the Kerygma? A Study of I Cor 15:3-8 and Gal 1:11-17.” _Journal of Biblical Literature_ 76 (3): 181–91. [https://doi.org/10.2307/3261567](https://doi.org/10.2307/3261567).
 

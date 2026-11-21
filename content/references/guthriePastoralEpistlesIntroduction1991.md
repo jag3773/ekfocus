@@ -19,3 +19,9 @@ ingested: 2026-11-14
 publish: true
 modified: 2026-11-14T20:30:53.000Z
 ---
+
+[[Donald Guthrie]], [[Paul the Apostle]]. Eerdmans Pub Co, 1991.
+
+Guthrie's work on the Pastoral Epistles is part of the Tyndale New Testament Commentaries, a popular series designed to help the general Bible reader understand clearly what the text actually says and what it means without depending unduly on scholarly technicalities.
+
+[Source](https://www.goodreads.com/book/show/2008623)

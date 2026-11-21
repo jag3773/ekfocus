@@ -28,8 +28,6 @@ publish: true
 modified: 2026-11-17T23:13:25.148Z
 ---
 
-# Graded reader of Biblical Hebrew
-
 ## Bibliography
     Van Pelt, Miles V., and Gary Davis Pratico. 2006. _Graded Reader of Biblical Hebrew: A Guide to Reading the Hebrew Bible_. Grand Rapids, Mich: Zondervan.
 

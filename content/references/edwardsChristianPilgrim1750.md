@@ -20,9 +20,6 @@ publish: true
 modified: 2026-11-17T23:34:03.596Z
 ---
 
-# The Christian Pilgrim
-Links: [Amazon.com Link](https://smile.amazon.com/Christian-Pilgrim-Annotated-Jonathan-Edwards-ebook/dp/B085FQG425/ref=sr_1_3?crid=2NHD0RUB26S6V&keywords=the+christian+pilgrim+edwards&qid=1668292355&sprefix=the+christian+pilgrim+edward%2Caps%2C110&sr=8-3)
-
 ## Bibliography
     Edwards, Jonathan. 1750. _The Christian Pilgrim_.
 

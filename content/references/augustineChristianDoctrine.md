@@ -23,9 +23,6 @@ publish: true
 modified: 2026-11-18T02:45:49.981Z
 ---
 
-# On Christian Doctrine
-Links: [Amazon.com Link](https://smile.amazon.com/Christian-Doctrine-Active-Table-Contents-ebook/dp/B005FY62NA/ref=sr_1_3?crid=P4DQ7CYBC77S&dchild=1&keywords=on+christian+doctrine+augustine&qid=1630498606&sprefix=on+christian+do%2Caps%2C175&sr=8-3)
-
 ## Bibliography
     Augustine, Saint. n.d. _On Christian Doctrine_. Edited by Philip Schaff. Translated by Reverend Marcus Dods and Reverend J. F. Shaw.
 

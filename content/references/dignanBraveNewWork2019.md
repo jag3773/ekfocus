@@ -44,8 +44,6 @@ publish: true
 modified: 2026-11-17T22:41:15.730Z
 ---
 
-# Brave new work
-
 ## Bibliography
     Dignan, Aaron. 2019. _Brave New Work: Are You Ready to Reinvent Your Organization?_ New York: Portfolio/Penguin.
 

@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T23:32:50.395Z
 ---
 
-# Desiring God
-
 ## Bibliography
     Piper, John. 2011. _Desiring God: Meditations of a Christian Hedonist_. Colorado Springs, Colo.: Multnomah.
 

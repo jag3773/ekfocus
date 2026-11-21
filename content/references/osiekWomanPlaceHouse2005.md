@@ -17,8 +17,6 @@ publish: true
 modified: 2026-11-08T15:31:03.532Z
 ---
 
-# A Woman's Place: House Churches In Earliest Christianity
-
 ## Metadata
 
 * Authors:: [[Carolyn Osiek]]
@@ -29,5 +27,3 @@ modified: 2026-11-08T15:31:03.532Z
 ## Abstract
 
 This focused look at women in the household context discusses the importance of issues of space and visibility in shaping the lives of early Christian women. Several aspects of women's everyday existence are investigated, including the lives of wives, widows, women with children, female slaves, women as patrons, household leaders, and teachers. In addition, several key themes emerge: hospitality, dining practices, and the extent of female segregation.
-
-

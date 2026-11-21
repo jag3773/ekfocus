@@ -30,8 +30,6 @@ publish: true
 modified: 2026-11-15T19:37:30.347Z
 ---
 
-# 'The Roman Family' in Recent Research
-
 ## Bibliography
     Rawson, Beryl. 2003. “‘The Roman Family’ in Recent Research: State of the Question.” _Biblical Interpretation_ 11 (2): 119–38. [https://doi.org/10.1163/156851503765661249](https://doi.org/10.1163/156851503765661249).
 

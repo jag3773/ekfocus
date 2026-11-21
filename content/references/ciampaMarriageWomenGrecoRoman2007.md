@@ -18,8 +18,6 @@ publish: true
 modified: 2026-11-16T01:39:20.560Z
 ---
 
-# Marriage and Women in the Greco-Roman and Jewish World of the NT
-
 ## Bibliography
     Ciampa, Roy. 2007. “Marriage and Women in the Greco-Roman and Jewish World of the NT.”
 

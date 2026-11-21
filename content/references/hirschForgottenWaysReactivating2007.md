@@ -67,8 +67,6 @@ publish: true
 modified: 2026-11-17T22:23:54.434Z
 ---
 
-# The Forgotten Ways
-
 ## Bibliography
     Hirsch, Alan. 2007. _The Forgotten Ways: Reactivating the Missional Church_. Grand Rapids, MI: Us Imports.
 

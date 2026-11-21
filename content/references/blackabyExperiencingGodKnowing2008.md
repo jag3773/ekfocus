@@ -20,9 +20,6 @@ publish: true
 modified: 2026-11-17T22:42:45.194Z
 ---
 
-# Experiencing God
-Links: [Amazon.com Link](https://smile.amazon.com/Experiencing-God-Henry-T-Blackaby-ebook/dp/B002ZJSVSC/ref=sr_1_1?crid=3AYOYC7XE713S&dchild=1&keywords=experiencing+god+by+henry+blackaby&qid=1608516106&s=digital-text&sprefix=experiencing+god%2Cdigital-text%2C189&sr=1-1)
-
 ## Bibliography
     Blackaby, Henry T., Richard Blackaby, and Claude V. King. 2008. _Experiencing God: Knowing and Doing the Will of God, Revised and Expanded_. Revised, Expanded ed. edition. B&H Books.
 

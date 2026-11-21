@@ -23,9 +23,6 @@ publish: true
 modified: 2026-11-18T02:55:23.276Z
 ---
 
-# The King Jesus Gospel
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B005IOZUDA/ref=kinw_myk_ro_title)
-
 ## Bibliography
     McKnight, Scot, and N. T. Wright and Dallas Willard. 2011. _The King Jesus Gospel: The Original Good News Revisited_. Zondervan.
 

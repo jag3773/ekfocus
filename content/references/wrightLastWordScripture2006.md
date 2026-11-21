@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-18T00:00:28.987Z
 ---
 
-# The last word
-
 ## Bibliography
     Wright, N. T and Society for Promoting Christian Knowledge (Great Britain). 2006. _The Last Word: Scripture and the Authority of God -- Getting beyond the Bible Wars_. New York: HarperCollins.
 

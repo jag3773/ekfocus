@@ -37,9 +37,6 @@ publish: true
 modified: 2026-11-17T22:53:00.813Z
 ---
 
-# Organize for Complexity
-Links: [Amazon.com Link](https://www.amazon.com/Organize-Complexity-High-Performance-Organization-Publishing/dp/0991537602/ref=sr_1_4?dchild=1&keywords=Niels+Pflaeging&qid=1610719179&sr=8-4)
-
 ## Bibliography
     Pflaeging, Niels. 2014. _Organize for Complexity: How to Get Life Back Into Work to Build the High-Performance Organization_. 5th revised edition. With Pia Steinmann. BetaCodex Publishing.
 

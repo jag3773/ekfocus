@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:12:59.293Z
 ---
 
-# Sacred marriage
-
 ## Bibliography
     Thomas, Gary. 2002. _Sacred Marriage: What If God Designed Marriage to Make Us Holy More than to Make Us Happy?_ Grand Rapids, Mich.: Zondervan.
 

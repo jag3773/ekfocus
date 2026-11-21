@@ -29,9 +29,6 @@ publish: true
 modified: 2026-11-17T23:44:45.109Z
 ---
 
-# Think Again
-Links: [Amazon.com Link](https://smile.amazon.com/Think-Again-Power-Knowing-What-ebook/dp/B08H177WQP/ref=sr_1_1?crid=3LNHATKZFVUPR&keywords=think+again&qid=1656172210&s=digital-text&sprefix=think+again%2Cdigital-text%2C112&sr=1-1)
-
 ## Bibliography
     Grant, Adam. 2021. _Think Again: The Power of Knowing What You Don’t Know_. Viking.
 

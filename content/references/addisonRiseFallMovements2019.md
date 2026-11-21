@@ -63,9 +63,6 @@ publish: true
 modified: 2026-11-15T19:37:24.289Z
 ---
 
-# The Rise and Fall of Movements
-Links: [Amazon.com Link](https://www.amazon.com/Rise-Fall-Movements-Roadmap-Leaders/dp/0998639362/ref=sr_1_2?dchild=1&keywords=the+rise+and+fall+of+movements&qid=1608425879&s=books&sr=1-2)
-
 ## Bibliography
     Addison, Steve, and David Garrison. 2019. _The Rise and Fall of Movements: A Roadmap for Leaders_. 100Movement Publishing.
 

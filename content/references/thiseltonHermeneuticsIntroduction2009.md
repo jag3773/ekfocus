@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-15T19:37:31.518Z
 ---
 
-# Hermeneutics
-
 ## Bibliography
     Thiselton, Anthony C. 2009. _Hermeneutics: An Introduction_. Grand Rapids, Mich: W.B. Eerdmans Pub. Co.
 

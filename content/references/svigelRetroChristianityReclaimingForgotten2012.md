@@ -62,9 +62,6 @@ publish: true
 modified: 2026-11-16T01:40:44.629Z
 ---
 
-# RetroChristianity
-Links: [Amazon.com Link](https://www.amazon.com/RetroChristianity-Reclaiming-Forgotten-Michael-Svigel-ebook/dp/B007RPRSP6/ref=sr_1_3?dchild=1&keywords=retro+christianity&qid=1633114062&s=digital-text&sr=1-3)
-
 ## Bibliography
     Svigel, Michael J. 2012. _RetroChristianity: Reclaiming the Forgotten Faith_. Crossway.
 

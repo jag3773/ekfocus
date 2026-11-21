@@ -17,8 +17,6 @@ publish: true
 modified: 2026-11-15T19:37:25.335Z
 ---
 
-# Daring greatly
-
 ## Bibliography
     Brown, Brené. 2012. _Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead_.
 

@@ -82,8 +82,6 @@ publish: true
 modified: 2026-11-18T02:49:29.694Z
 ---
 
-# Global Pentacostalism and the Spirit
-
 ## Bibliography
     Reed, Jeff. 2019. _Global Pentacostalism and the Spirit_. The Encyclicals. BILD International.
 

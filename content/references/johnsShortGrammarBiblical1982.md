@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T22:40:53.411Z
 ---
 
-# A short grammar of biblical aramaic
-
 ## Bibliography
     Johns, Alger F. 1982. _A Short Grammar of Biblical Aramaic_. 5. Aufl. Andrews University Monographs Volume 01. Berrien Springs, Mich: Andrews University Press.
 

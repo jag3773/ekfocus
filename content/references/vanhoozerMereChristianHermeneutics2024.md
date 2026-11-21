@@ -19,9 +19,6 @@ publish: true
 modified: 2026-11-16T01:40:49.862Z
 ---
 
-# Mere Christian Hermeneutics
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0CW1BZB9Y/ref=x_gr_bb_kindle?caller=Goodreads&tag=x_gr_bb_kindle-20)
-
 ## Bibliography
     Vanhoozer, Kevin J. 2024. _Mere Christian Hermeneutics: Transfiguring What It Means to Read the Bible Theologically_. Zondervan Academic.
 

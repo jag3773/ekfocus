@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-15T19:37:24.781Z
 ---
 
-# Jesus and the eyewitnesses
-
 ## Bibliography
     Bauckham, Richard. 2006. _Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony_. Nachdr. Grand Rapids, Mich.: Eerdmans.
 

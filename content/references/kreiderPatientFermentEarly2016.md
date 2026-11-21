@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-17T23:34:33.305Z
 ---
 
-# The patient ferment of the early church: the improbable rise of Christianity in the Roman Empire
-
 ## Metadata
 
 * Authors:: [[Alan Kreider]]

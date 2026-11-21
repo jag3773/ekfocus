@@ -25,8 +25,6 @@ publish: true
 modified: 2026-11-17T22:42:15.328Z
 ---
 
-# Exodus
-
 ## Bibliography
     Fretheim, Terence E. 1991. _Exodus_. Interpretation, a Bible Commentary for Teaching and Preaching. Louisville: John Knox Press.
 

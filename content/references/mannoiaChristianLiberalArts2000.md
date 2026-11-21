@@ -18,8 +18,6 @@ publish: true
 modified: 2026-11-15T19:37:29.132Z
 ---
 
-# Christian liberal arts
-
 ## Bibliography
     Mannoia, V. James. 2000. _Christian Liberal Arts: An Education That Goes Beyond_. Lanham, Md.: Rowman & Littlefield.
 

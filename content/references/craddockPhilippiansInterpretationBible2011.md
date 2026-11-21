@@ -20,9 +20,6 @@ publish: true
 modified: 2026-11-15T19:37:25.938Z
 ---
 
-# Philippians
-Links: [Amazon.com Link](https://www.amazon.com/Philippians-Interpretation-Commentary-Teaching-Preaching/dp/0664238831)
-
 ## Bibliography
     Craddock, Fred B. 2011. _Philippians: Interpretation: A Bible Commentary for Teaching and Preaching_. Westminster John Knox Press.
 

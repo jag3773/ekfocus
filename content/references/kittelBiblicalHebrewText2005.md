@@ -28,8 +28,6 @@ publish: true
 modified: 2026-11-15T19:37:28.511Z
 ---
 
-# Biblical Hebrew
-
 ## Bibliography
     Kittel, Bonnie Pedrotti, Vicki Hoffer, and Rebecca Abts Wright. 2005. _Biblical Hebrew: Text and Workbook_. 2nd ed. Yale Language Series. New Haven: Yale University Press.
 

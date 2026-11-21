@@ -27,9 +27,6 @@ publish: true
 modified: 2026-11-17T23:32:50.378Z
 ---
 
-# The Hermeneutical Spiral
-Links: [Amazon.com Link](https://www.amazon.com/Hermeneutical-Spiral-Comprehensive-Introduction-Interpretation/dp/0830828265/ref=sr_1_1?crid=8TK1ZFP4JUR2&dchild=1&keywords=the+hermeneutical+spiral&qid=1608426687&s=books&sprefix=the+hermeneutical+spi%2Cstripbooks%2C177&sr=1-1)
-
 ## Bibliography
     Osborne, Grant R. 2006. _The Hermeneutical Spiral: A Comprehensive Introduction to Biblical Interpretation_. Revised and Expanded edition. Downers Grove, Ill: IVP Academic.
 

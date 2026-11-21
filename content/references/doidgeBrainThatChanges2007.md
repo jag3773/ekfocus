@@ -18,9 +18,6 @@ publish: true
 modified: 2026-11-15T19:37:26.203Z
 ---
 
-# The Brain That Changes Itself
-Links: [Amazon.com Link](https://www.amazon.com/Brain-That-Changes-Itself-Frontiers-dp-0143113100/dp/0143113100/ref=mt_other?_encoding=UTF8&me=&qid=1657655124)
-
 ## Bibliography
     Doidge, Norman. 2007. _The Brain That Changes Itself: Stories of Personal Triumph from the Frontiers of Brain Science_. Reprint edition. London: Penguin Life.
 

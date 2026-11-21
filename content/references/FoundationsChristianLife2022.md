@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-16T01:38:53.714Z
 ---
 
-# Foundations of the Christian Life
-
 ## Bibliography
     “Foundations of the Christian Life.” 2022.
 

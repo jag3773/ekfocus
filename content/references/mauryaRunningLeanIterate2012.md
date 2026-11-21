@@ -29,9 +29,6 @@ publish: true
 modified: 2026-11-17T22:48:38.387Z
 ---
 
-# Running Lean
-Links: [Amazon.com Link](https://www.amazon.com/Running-Lean-Iterate-Plan-Works/dp/1449305172)
-
 ## Bibliography
     Maurya, Ash. 2012. _Running Lean: Iterate from Plan A to a Plan That Works_. 2nd edition. Sebastopol, CA: O’Reilly Media.
 

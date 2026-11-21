@@ -23,9 +23,6 @@ publish: true
 modified: 2026-11-17T23:44:15.398Z
 ---
 
-# Humility
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B01E9KVPUA/ref=ppx_yo_dt_b_d_asin_title_o00?ie=UTF8&psc=1)
-
 ## Bibliography
     Murray, Andrew. 2016. _Humility_. Aneko Press.
 

@@ -68,9 +68,6 @@ publish: true
 modified: 2026-11-16T01:39:20.548Z
 ---
 
-# Kingdom First
-Links: [Amazon.com Link](https://smile.amazon.com/Kingdom-First-Jeff-Christopherson-ebook/dp/B078NK4KNZ/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
-
 ## Bibliography
     Christopherson, Jeff, and Mac Lake. 2015. _Kingdom First: Starting Churches That Shape Movements_. B&H Books.
 

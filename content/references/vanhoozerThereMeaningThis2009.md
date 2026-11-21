@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-18T00:00:28.937Z
 ---
 
-# Is there a meaning in this text?
-
 ## Bibliography
     Vanhoozer, Kevin J., and Craig L. Blomberg. 2009. _Is There a Meaning in This Text? The Bible, the Reader, and the Morality of Literary Knowledge_. 10. anniversary ed. Landmarks in Christian Scholarship. Grand Rapids, Mich: Zondervan.
 

@@ -76,9 +76,6 @@ publish: true
 modified: 2026-11-17T22:37:40.863Z
 ---
 
-# The Kingdom Unleashed
-Links: [Amazon.com Link](https://www.amazon.com/Kingdom-Unleashed-1st-Century-Transforming-Thousands/dp/1732239908/ref=sr_1_1?dchild=1&keywords=the+kingdom+unleashed&qid=1608426533&s=books&sr=1-1)
-
 ## Bibliography
     Trousdale, Jerry, and Glenn Sunshine. 2018. _The Kingdom Unleashed: How Jesus’ 1st-Century Kingdom Values Are Transforming Thousands of Cultures and Awakening His Church_. DMM Library.
 

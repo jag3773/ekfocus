@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-18T02:54:54.302Z
 ---
 
-# Paul in Different Perspectives
-
 ## Bibliography
     Wright, N. T. 2005. “Paul in Different Perspectives.” NTWrightPage. January 3, 2005. [https://ntwrightpage.com/2005/01/03/paul-in-different-perspectives/](https://ntwrightpage.com/2005/01/03/paul-in-different-perspectives/).
 

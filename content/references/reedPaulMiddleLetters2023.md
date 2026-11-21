@@ -38,8 +38,6 @@ publish: true
 modified: 2026-11-16T01:40:30.011Z
 ---
 
-# Paul's Middle Letters: Fully Revealing Christ's Grand Strategy
-
 ## Bibliography
     Reed, Jeff. 2023. _Paul’s Middle Letters: Fully Revealing Christ’s Grand Strategy_. Mastering the Scriptures.
 

@@ -37,8 +37,6 @@ publish: true
 modified: 2026-11-17T23:11:19.596Z
 ---
 
-# The hole in our holiness
-
 ## Bibliography
     DeYoung, Kevin. 2014. _The Hole in Our Holiness: Filling the Gap between Gospel Passion and the Pursuit of Godliness_.
 

@@ -31,8 +31,6 @@ publish: true
 modified: 2026-11-16T01:39:36.483Z
 ---
 
-# How to read the Bible for all its worth
-
 ## Bibliography
     Fee, Gordon D., and Douglas K. Stuart. 2003. _How to Read the Bible for All Its Worth_. 3rd ed. Zondervan.
 

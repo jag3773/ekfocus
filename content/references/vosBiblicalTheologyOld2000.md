@@ -40,8 +40,6 @@ publish: true
 modified: 2026-11-17T22:14:01.058Z
 ---
 
-# Biblical theology
-
 ## Bibliography
     Vos, Geerhardus. 2000. _Biblical Theology: Old and New Testaments_. Reprinted. Edinburgh: Banner of Thruth.
 

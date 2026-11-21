@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T23:13:19.070Z
 ---
 
-# The advantage
-
 ## Bibliography
     Lencioni, Patrick. 2012. _The Advantage: Why Organizational Health Trumps Everything Else in Business_. 1st ed. San Francisco, Calif: Jossey-Bass.
 

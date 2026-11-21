@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T23:32:50.435Z
 ---
 
-# Basics of biblical Hebrew workbook
-
 ## Metadata
 
 * Authors:: [[Gary Davis Pratico]], [[Miles V Van Pelt]]
@@ -35,5 +33,3 @@ modified: 2026-11-17T23:32:50.435Z
 ## Abstract
 
 A workbook to aid in learning Hebrew.
-
-

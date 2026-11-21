@@ -25,9 +25,6 @@ publish: true
 modified: 2026-11-17T22:38:17.708Z
 ---
 
-# The Starfish and the Spider
-Links: [Amazon.com Link](https://smile.amazon.com/Starfish-Spider-Unstoppable-Leaderless-Organizations/dp/1591841836/ref=sr_1_1?crid=1WFUQLVYYGEH3&dchild=1&keywords=starfish+and+the+spider&qid=1608482360&sprefix=stafish+and+the+spi%2Caps%2C179&sr=8-1)
-
 ## Bibliography
     Brafman, Ori, and Rod A. Beckstrom. 2008. _The Starfish and the Spider: The Unstoppable Power of Leaderless Organizations_. Reprint edition. New York: Portfolio.
 

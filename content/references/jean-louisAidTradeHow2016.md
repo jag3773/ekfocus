@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-17T22:57:37.351Z
 ---
 
-# From aid to trade
-
 ## Bibliography
     Jean-Louis, Daniel, and Jacqueline Klamer. 2016. _From Aid to Trade: How Aid Organizations, Businesses, and Governments Can Work Together: Lessons Learned from Haiti_. Fresh Strategy Press.
 

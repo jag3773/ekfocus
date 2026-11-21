@@ -29,8 +29,6 @@ publish: true
 modified: 2026-11-17T23:38:08.960Z
 ---
 
-# Forgotten God
-
 ## Bibliography
     Chan, Francis, and Danae Yankoski. 2009. _Forgotten God: Reversing Our Tragic Neglect of the Holy Spirit_. 1st ed. Colorado Springs, CO: David C. Cook.
 

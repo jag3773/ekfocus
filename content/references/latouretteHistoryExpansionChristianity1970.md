@@ -12,4 +12,5 @@ ingested: 2026-11-15
 publish: true
 modified: 2026-11-15T20:16:57.154Z
 ---
-# A History of the Expansion of Christianity
+
+[[Kenneth S. Latourette]]. Zondervan Publishing House, 1970.

@@ -44,8 +44,6 @@ publish: true
 modified: 2026-11-17T22:16:34.786Z
 ---
 
-# Dominion and dynasty
-
 ## Bibliography
     Dempster, Stephen G. 2003. _Dominion and Dynasty: A Biblical Theology of the Hebrew Bible_. New Studies in Biblical Theology 15. Leicester, England : Downers Grove, Ill: Apollos ; InterVarsity Press.
 

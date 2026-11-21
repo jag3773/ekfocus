@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T23:15:34.831Z
 ---
 
-# By grace alone
-
 ## Bibliography
     Ferguson, Sinclair B. 2010. _By Grace Alone: How the Grace of God Amazes Me_. Orlando, Fla: Reformation Trust Pub.
 

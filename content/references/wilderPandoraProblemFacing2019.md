@@ -38,9 +38,6 @@ publish: true
 modified: 2026-11-17T23:14:00.230Z
 ---
 
-# The Pandora Problem
-Links: [Amazon.com Link](https://www.amazon.com/Pandora-Problem-Narcissism-Leaders-Ourselves-ebook/dp/B07MB8H75C/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1648070575&sr=1-1)
-
 ## Bibliography
     Wilder, E. James. 2019. _The Pandora Problem: Facing Narcissism in Leaders & Ourselves_. Deeper Walk International.
 

@@ -78,8 +78,6 @@ publish: true
 modified: 2026-11-17T22:25:37.644Z
 ---
 
-# The Gathering
-
 ## Bibliography
     Reed, Jeff. 2021. _The Gathering_. The Encyclicals. BILD International.
 

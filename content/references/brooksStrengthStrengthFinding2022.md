@@ -28,9 +28,6 @@ publish: true
 modified: 2026-11-17T23:36:11.843Z
 ---
 
-# From Strength to Strength
-Links: [Amazon.com Link](https://www.amazon.com/Strength-Finding-Success-Happiness-Purpose-ebook/dp/B08WCKY8MB/ref=sr_1_1?crid=2CF91JEC2PPYO&dib=eyJ2IjoiMSJ9.k5fY5qdKFw6rXyROQGCo7YAJ3KUprwVxQJ_YQ7gDBLiERjBoyw4EJ5F04bsGg7Bnmr_zzvTmY5PzBj8ittTGc16wUWnqp4Y_b2-TFR5wVxB0pNzUSlGIi4cUL7a6Muun6TkglBcZ8lbVZoqm9BZK-Bp5UFBgWCmSZ0NJiKSry_0yOEGuxD2lehCIs3ClrVkl3vh3P-qQveg1eQCeXMeMoFqfe5ENO_vi3Sk5wFdhMiI.JmnBDcS0b_8ZynbRSmP9XXORQiBd4Y07MZcBPGrEfZI&dib_tag=se&keywords=from+strength+to+strength+book&qid=1713357650&sprefix=from+stre%2Caps%2C93&sr=8-1)
-
 ## Bibliography
     Brooks, Arthur C. 2022. _From Strength to Strength: Finding Success, Happiness, and Deep Purpose in the Second Half of Life_. Portfolio.
 

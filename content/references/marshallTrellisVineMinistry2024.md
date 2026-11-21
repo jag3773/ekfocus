@@ -26,9 +26,6 @@ publish: true
 modified: 2026-11-17T22:24:25.230Z
 ---
 
-# The Trellis and the Vine
-Links: [Amazon.com Link](https://www.amazon.com/Trellis-Vine-ministry-mind-shift-everything-ebook/dp/B0CW1FWT5G/ref=sr_1_3?crid=1MWO1VG0G5X9X&dib=eyJ2IjoiMSJ9.3ROtSEiiHlN6qoHrYwrr7O3R9Rp-yTzBGsjc0VaEJDIzZ3i1xPDryfPesVcJz8TdKcf4yed8EOOFiIvag26VX7aa4-7WZ-amB9qpnaeEdI9l6ulDfI5s15Y_JFEbmskmV6WEOH7TtoJDjrOdj8hXFd5zs5oDNI1iT6AQiFXOJNIcH7zAYfLKVCD8kmCu8KVXMxmdc2w3sMUOMY9FpziSmVWUKxoIZ0w_FqTuLnAVyMc.zrq__Kx-lFlnzc_BfK_Wl7NjMfMV0gb-y3lAqSNjQTA&dib_tag=se&keywords=The+Trellis+and+the+Vine&qid=1711466733&s=books&sprefix=the+trellis+and+the+vine%2Cstripbooks%2C226&sr=1-3)
-
 ## Bibliography
     Marshall, Colin, and Tony Payne. 2024. _The Trellis and the Vine: The Ministry Mind-Shift That Changes Everything_. 3rd edition. Matthias Media.
 

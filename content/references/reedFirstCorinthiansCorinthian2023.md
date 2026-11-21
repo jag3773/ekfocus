@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-16T01:40:29.216Z
 ---
 
-# First Corinthians, The Corinthian Letters: Progressing the Gospel Through Multiplying Churches
-
 ## Bibliography
     Reed, Jeff. 2023. _First Corinthians, The Corinthian Letters: Progressing the Gospel Through Multiplying Churches_. Mastering the Scriptures.
 

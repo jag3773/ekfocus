@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T23:33:59.359Z
 ---
 
-# The semantics of biblical language
-
 ## Bibliography
     Barr, James. 2004. _The Semantics of Biblical Language_. Eugene, Oregon: Wipf & Stock.
 

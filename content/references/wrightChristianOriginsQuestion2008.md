@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-18T02:54:54.314Z
 ---
 
-# Christian origins and the question of God. Vol. 2
-
 ## Bibliography
     Wright, N. T. 2008. _Christian Origins and the Question of God. Vol. 2: Jesus and the Victory of God_. Nachdr. Minneapolis: Fortress Press.
 

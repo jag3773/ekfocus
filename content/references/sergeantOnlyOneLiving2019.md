@@ -72,9 +72,6 @@ publish: true
 modified: 2026-11-18T02:48:35.843Z
 ---
 
-# The Only One
-Links: [Amazon.com Link](https://www.amazon.com/Only-One-Living-Fully-God-ebook/dp/B09NRRV7T9/ref=sr_1_1?crid=119NCTAZT1OA5&keywords=the+only+one+sergeant&qid=1670978879&sprefix=the+only+one+sergean%2Caps%2C132&sr=8-1)
-
 ## Bibliography
     Sergeant, Curtis. 2019. _The Only One:: Living Fully In, By, and For God_. William Carey Publishing.
 

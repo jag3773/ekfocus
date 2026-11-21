@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-17T23:12:28.373Z
 ---
 
-# The Riddle of joy
-
 ## Bibliography
     Macdonald, Michael H., and Andrew A. Tadie, eds. 1989. _The Riddle of Joy: G.K. Chesterton and C.S. Lewis_. Grand Rapids, Mich: W.B. Eerdmans.
 

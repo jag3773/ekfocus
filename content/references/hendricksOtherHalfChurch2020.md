@@ -84,8 +84,6 @@ publish: true
 modified: 2026-11-17T22:23:33.983Z
 ---
 
-# The other half of church
-
 ## Bibliography
     Hendricks, Michel, and Jim Wilder. 2020. _The Other Half of Church: Christian Community, Brain Science, and Overcoming Spiritual Stagnation_. Chicago: Moody Publishers.
 

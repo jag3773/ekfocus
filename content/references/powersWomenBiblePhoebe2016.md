@@ -18,8 +18,6 @@ publish: true
 modified: 2026-11-15T19:37:30.232Z
 ---
 
-# Women of the Bible
-
 ## Bibliography
     Powers, Leigh. 2016. “Women of the Bible: Phoebe (Romans 16:1-2).” _My Life.  His Story._ (blog). April 28, 2016. [https://leighpowers.com/2016/04/28/women-bible-phoebe-romans-161-2/](https://leighpowers.com/2016/04/28/women-bible-phoebe-romans-161-2/).
 

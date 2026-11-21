@@ -59,8 +59,6 @@ publish: true
 modified: 2026-11-17T22:40:03.902Z
 ---
 
-# Seven Things I've Learned in Seven Years of Disciple Making
-
 ## Bibliography
     Wood, Lee. 2021. _Seven Things I’ve Learned in Seven Years of Disciple Making_.
 

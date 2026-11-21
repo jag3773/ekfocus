@@ -21,3 +21,7 @@ ingested: 2026-11-14
 publish: true
 modified: 2026-11-14T20:30:35.586Z
 ---
+
+[[Michael Green]]. Eerdmans, 2004.
+
+[Source](https://www.goodreads.com/book/show/265815.Evangelism_in_the_Early_Church)

@@ -25,8 +25,6 @@ publish: true
 modified: 2026-11-17T22:41:08.907Z
 ---
 
-# A grammar of biblical Hebrew
-
 ## Bibliography
     Joüon, Paul, and T. Muraoka. 2006. _A Grammar of Biblical Hebrew_. Subsidia Biblica 27. Roma: Pontificio istituto biblico.
 

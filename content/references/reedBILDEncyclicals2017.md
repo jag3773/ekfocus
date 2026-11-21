@@ -61,8 +61,6 @@ publish: true
 modified: 2026-11-17T23:56:51.480Z
 ---
 
-# BILD Encyclicals
-
 ## Bibliography
     Reed, Jeff. 2017. _BILD Encyclicals_. BILD International.
 

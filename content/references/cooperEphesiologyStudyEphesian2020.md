@@ -37,9 +37,6 @@ publish: true
 modified: 2026-11-17T22:16:57.963Z
 ---
 
-# Ephesiology
-Links: [Amazon.com Link](https://www.amazon.com/Ephesiology-Ephesian-Movement-Michael-Cooper-ebook/dp/B09NRS185T/ref=sr_1_1?crid=38XVECYI3ZAHV&keywords=ephesiology&qid=1700857681&s=digital-text&sprefix=ephesiology%2Cdigital-text%2C108&sr=1-1)
-
 ## Bibliography
     Cooper, Michael T. 2020. _Ephesiology: A Study of the Ephesian Movement_. William Carey Publishing.
 

@@ -18,8 +18,6 @@ publish: true
 modified: 2026-11-16T01:39:46.577Z
 ---
 
-# Philippians 1:9-11 Exegesis Paper
-
 ## Bibliography
     Griffin, Jesse. 2010. “Philippians 1:9-11 Exegesis Paper.”
 

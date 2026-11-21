@@ -47,8 +47,6 @@ publish: true
 modified: 2026-11-17T23:11:17.862Z
 ---
 
-# Understanding people
-
 ## Bibliography
     Crabb, Larry. 1987. _Understanding People: Deep Longings for Relationship_. Ministry Resources Library.
 

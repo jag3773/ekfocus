@@ -60,8 +60,6 @@ publish: true
 modified: 2026-11-16T01:38:59.578Z
 ---
 
-# Zúme Training Book
-
 ## Bibliography
     _Zúme Training Book_. 2022. William Carey Publishing. [https://zume.training/book/](https://zume.training/book/).
 

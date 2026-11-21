@@ -82,8 +82,6 @@ publish: true
 modified: 2026-11-17T22:25:39.748Z
 ---
 
-# Uneducated Apostles
-
 ## Bibliography
     Reed, Jeff. 2018. _Uneducated Apostles_. The Encyclicals. BILD International.
 

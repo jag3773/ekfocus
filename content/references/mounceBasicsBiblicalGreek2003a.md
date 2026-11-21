@@ -26,8 +26,6 @@ publish: true
 modified: 2026-11-17T23:11:03.957Z
 ---
 
-# Basics of biblical Greek grammar
-
 ## Bibliography
     Mounce, William D. 2003. _Basics of Biblical Greek Grammar_. 2nd ed. Grand Rapids, Mich: Zondervan.
 

@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T23:32:50.383Z
 ---
 
-# Knowing God
-
 ## Bibliography
     Packer, J. I. 1993. _Knowing God_. 20th anniversary ed. Downers Grove, Ill: InterVarsity Press.
 

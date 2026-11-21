@@ -68,9 +68,6 @@ publish: true
 modified: 2026-11-17T22:16:44.054Z
 ---
 
-# The Spontaneous Expansion of the Church
-Links: [Amazon.com Link](https://www.amazon.com/Spontaneous-Expansion-Church-Causes-Hinder/dp/198510315X/ref=sr_1_2?crid=219Y6I5EV6V1D&dchild=1&keywords=spontaneous+expansion+of+the+church&qid=1608425532&sprefix=spontaneous+expansion%2Cstripbooks%2C178&sr=8-2)
-
 ## Bibliography
     Allen, Roland, and Jawbone Digital. 2018. _The Spontaneous Expansion of the Church: And the Causes Which Hinder It_. CreateSpace Independent Publishing Platform.
 

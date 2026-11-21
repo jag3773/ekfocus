@@ -24,9 +24,6 @@ publish: true
 modified: 2026-11-17T23:38:35.955Z
 ---
 
-# Come And Go
-Links: [Amazon.com Link](https://smile.amazon.com/Come-Go-Living-Mission-God/dp/1733855807/ref=sr_1_1?dchild=1&keywords=come+and+go+esther+terry&qid=1608516174&sr=8-1)
-
 ## Bibliography
     Terry, Esther. 2020. _Come And Go: Living On Mission With God_. bowker.
 

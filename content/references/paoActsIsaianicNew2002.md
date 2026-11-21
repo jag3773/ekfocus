@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-15T19:37:29.925Z
 ---
 
-# Acts and the Isaianic new exodus
-
 ## Bibliography
     Pao, David W. 2002. _Acts and the Isaianic New Exodus_. Biblical Studies Library. Grand Rapids, Mich: Baker Academic.
 

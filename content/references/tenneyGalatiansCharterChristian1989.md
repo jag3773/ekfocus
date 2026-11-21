@@ -19,9 +19,6 @@ publish: true
 modified: 2026-11-17T23:38:21.315Z
 ---
 
-# Galatians
-Links: [Amazon.com Link](https://smile.amazon.com/Galatians-Christian-Merrill-C-Tenney/dp/0802804497/ref=sr_1_1?dchild=1&keywords=galatians+Tenney&qid=1608515754&sr=8-1)
-
 ## Bibliography
     Tenney, Merrill C. 1989. _Galatians: The Charter of Christian Liberty_. Grand Rapids, Mich.: Wm. B. Eerdmans Publishing Co.
 

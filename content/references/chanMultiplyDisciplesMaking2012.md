@@ -64,8 +64,6 @@ publish: true
 modified: 2026-11-17T22:22:33.205Z
 ---
 
-# Multiply
-
 ## Bibliography
     Chan, Francis, and Mark Beuving. 2012. _Multiply: Disciples Making Disciples_.
 

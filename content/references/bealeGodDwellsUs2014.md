@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:09:36.175Z
 ---
 
-# God dwells among us
-
 ## Bibliography
     Beale, G. K. 2014. _God Dwells among Us: Expanding Eden to the Ends of the Earth_. Downers Grove, Illinois: InterVarsity Press. [http://VH7QX3XE2P.search.serialssolutions.com/?V=1.0&L=VH7QX3XE2P&S=JCs&C=TC0001382788&T=marc&tab=BOOKS](http://VH7QX3XE2P.search.serialssolutions.com/?V=1.0&L=VH7QX3XE2P&S=JCs&C=TC0001382788&T=marc&tab=BOOKS).
 

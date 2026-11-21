@@ -17,3 +17,7 @@ ingested: 2026-11-14
 publish: true
 modified: 2026-11-14T20:30:35.526Z
 ---
+
+[[Robert M. Grant]]. Harper & Row, 1970.
+
+[Source](https://www.amazon.com/Augustus-Constantine-thrust-Christian-movement/dp/B0006CAHNM)

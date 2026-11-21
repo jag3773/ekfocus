@@ -18,3 +18,7 @@ ingested: 2026-11-14
 publish: true
 modified: 2026-11-14T20:30:52.986Z
 ---
+
+[[Gordon D. Fee]]. IVP Academic, 2010.
+
+[Source](https://www.goodreads.com/book/show/10071278)

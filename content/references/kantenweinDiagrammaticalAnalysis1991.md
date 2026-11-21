@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T22:41:11.248Z
 ---
 
-# Diagrammatical analysis.
-
 ## Bibliography
     Kantenwein, Lee L. 1991. _Diagrammatical Analysis._ Winona Lake, IN: Distributed by BMH Books.
 

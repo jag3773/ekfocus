@@ -19,9 +19,6 @@ publish: true
 modified: 2026-11-17T23:12:28.349Z
 ---
 
-# Prince Caspian
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B001I45UFW?ref_=dbs_m_mng_rwt_calw_tkin_3&storeType=ebooks)
-
 ## Bibliography
     Lewis, C. S. 2008. _Prince Caspian: The Return to Narnia_. Illustrated edition. HarperCollins.
 

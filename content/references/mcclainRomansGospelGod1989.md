@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T23:32:40.125Z
 ---
 
-# Romans
-
 ## Bibliography
     McClain, Alva J, and Herman A Hoyt. 1989. _Romans: The Gospel of God’s Grace : The Lectures of Alva J. McClain_. Winona Lake, Ind.: BMH Books.
 

@@ -46,8 +46,6 @@ publish: true
 modified: 2026-11-18T02:46:59.020Z
 ---
 
-# The temple and the church's mission
-
 ## Bibliography
     Beale, G. K. 2004. _The Temple and the Church’s Mission: A Biblical Theology of the Dwelling Place of God_. New Studies in Biblical Theology 17. Downers Grove, Ill: Apollos : Inter-Varsity Press.
 

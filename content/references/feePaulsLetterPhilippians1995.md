@@ -20,9 +20,6 @@ publish: true
 modified: 2026-11-15T19:37:26.631Z
 ---
 
-# Paul's Letter to the Philippians
-Links: [Amazon.com Link](https://www.amazon.com/Letter-Philippians-International-Commentary-Testament/dp/0802825117)
-
 ## Bibliography
     Fee, Gordon D. 1995. _Paul’s Letter to the Philippians_. Eerdmans.
 

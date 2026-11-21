@@ -18,8 +18,6 @@ publish: true
 modified: 2026-11-16T01:40:00.016Z
 ---
 
-# Rediscovering the Way of King Jesus
-
 ## Bibliography
     Jore, Tim. 2024. “Rediscovering the Way of King Jesus.” October.
 

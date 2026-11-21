@@ -18,8 +18,6 @@ publish: true
 modified: 2026-11-17T22:51:04.985Z
 ---
 
-# Flow: Living at the Peak of your Abilities
-
 ## Bibliography
     Csikszentmihalyi, Mihaly. 1994. _Flow: Living at the Peak of Your Abilities_. : Nightingale-Conant: Personal Development.
 

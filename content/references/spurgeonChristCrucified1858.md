@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-18T00:11:11.035Z
 ---
 
-# Christ Crucified
-
 ## Bibliography
     Spurgeon, C. H. 1858. “Christ Crucified.” Sermon presented at the Volume 46, Metropolitan Tabernacle Pulpit, March 14. [https://www.spurgeon.org/resource-library/sermons/christ-crucified-2/](https://www.spurgeon.org/resource-library/sermons/christ-crucified-2/).
 

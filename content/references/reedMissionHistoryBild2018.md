@@ -33,8 +33,6 @@ publish: true
 modified: 2026-11-16T01:40:29.769Z
 ---
 
-# Mission and History - Bild
-
 ## Bibliography
     Reed, Jeff. 2018. “Mission and History - Bild.” 2018. [https://bild.org/about-us/mission-and-history](https://bild.org/about-us/mission-and-history).
 

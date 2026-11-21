@@ -27,8 +27,6 @@ publish: true
 modified: 2026-11-17T23:13:37.739Z
 ---
 
-# The Apostle
-
 ## Bibliography
     Pollock, John. 2012. _The Apostle: A Life of Paul_. 3rd ed. Colorado Springs, CO: David C Cook.
 

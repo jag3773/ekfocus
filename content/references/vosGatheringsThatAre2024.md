@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-17T22:48:25.270Z
 ---
 
-# Gatherings that are Church, Today... Patterned After Acts
-
 ## Bibliography
     Vos, Michael. 2024. “Gatherings That Are Church, Today... Patterned After Acts.” February 5, 29.
 

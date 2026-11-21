@@ -27,8 +27,6 @@ publish: true
 modified: 2026-11-17T23:13:19.089Z
 ---
 
-# Identity and idolatry
-
 ## Bibliography
     Lints, Richard. 2015. _Identity and Idolatry: The Image of God and Its Inversion_. New Studies in Biblical Theology 36. Downers Grove, Illinois: InterVarsity Press.
 

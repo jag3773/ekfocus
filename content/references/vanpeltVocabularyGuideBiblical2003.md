@@ -26,14 +26,9 @@ publish: true
 modified: 2026-11-18T02:51:49.455Z
 ---
 
-# The vocabulary guide to Biblical Hebrew
-
 ## Metadata
 
 * Authors:: [[Miles V. Van Pelt]], [[Gary Davis Pratico]]
 * Cite key:: vanpeltVocabularyGuideBiblical2003
 * Tags:: #Bible, #Hebrew-language, #Grammar, #Word-frequency, #Own, #Language
 * Topics:: [[Read]]
-
-
-

@@ -27,8 +27,6 @@ publish: true
 modified: 2026-11-17T22:54:41.392Z
 ---
 
-# The lean startup: How today´s entrepreneurs use continuous innovation to create radically successful businesses
-
 ## Metadata
 
 * Authors:: [[Eric Ries]]

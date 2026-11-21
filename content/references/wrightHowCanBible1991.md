@@ -21,8 +21,6 @@ publish: true
 modified: 2026-11-18T02:54:54.318Z
 ---
 
-# How Can The Bible Be Authoritative?
-
 ## Bibliography
     Wright, N. T. 1991. “How Can The Bible Be Authoritative?” _Vox Evangelica_ 21: 7–32.
 

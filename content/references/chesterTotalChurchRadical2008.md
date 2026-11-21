@@ -25,8 +25,6 @@ publish: true
 modified: 2026-11-17T22:22:58.373Z
 ---
 
-# Total church
-
 ## Bibliography
     Chester, Tim, and Steve Timmis. 2008. _Total Church: A Radical Reshaping around Gospel and Community_. Wheaton, Ill: Crossway Books.
 

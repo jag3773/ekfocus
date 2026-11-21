@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-16T01:40:29.891Z
 ---
 
-# Paul's Later Letters: Fully Establishing the Churches According to Christ’s Design
-
 ## Bibliography
     Reed, Jeff. 2023. _Paul’s Later Letters: Fully Establishing the Churches According to Christ’s Design_. Mastering the Scriptures.
 

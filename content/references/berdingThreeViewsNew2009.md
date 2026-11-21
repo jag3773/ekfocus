@@ -25,8 +25,6 @@ publish: true
 modified: 2026-11-17T22:40:40.874Z
 ---
 
-# Three views on the New Testament use of the Old Testament
-
 ## Bibliography
     Berding, Kenneth, and Jonathan Lunde, eds. 2009. _Three Views on the New Testament Use of the Old Testament_. Counterpoints Series. Bible & Theology. Grand Rapids, MI: Zondervan.
 

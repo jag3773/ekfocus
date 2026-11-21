@@ -14,8 +14,6 @@ publish: true
 modified: 2026-11-08T15:31:03.588Z
 ---
 
-# apankrat/nullboard
-
 ## Metadata
 
 * URL:: [https://github.com/apankrat/nullboard](https://github.com/apankrat/nullboard)
@@ -25,5 +23,3 @@ modified: 2026-11-08T15:31:03.588Z
 ## Abstract
 
 Nullboard is a minimalist kanban board, focused on compactness and readability.
-
-

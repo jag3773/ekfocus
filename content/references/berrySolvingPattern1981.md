@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-18T00:07:07.051Z
 ---
 
-# Solving for Pattern
-
 ## Bibliography
     Berry, Wendell. 1981. “Solving for Pattern.” In _The Gift of Good Land: Further Essays Cultural & Agriculture_. North Point Press.
 

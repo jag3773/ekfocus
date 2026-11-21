@@ -32,9 +32,6 @@ publish: true
 modified: 2026-11-17T23:33:06.738Z
 ---
 
-# Linked
-Links: [Amazon.com Link](https://smile.amazon.com/Linked-Everything-Connected-Business-Everyday-ebook/dp/B00J1JPTNE/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1656171131&sr=8-3)
-
 ## Bibliography
     Barabási, Albert-László, and Jennifer Frangos. 2014. _Linked: How Everything Is Connected to Everything Else and What It Means for Business, Science, and Everyday Life_. 1st edition. Basic Books.
 

@@ -72,9 +72,6 @@ publish: true
 modified: 2026-11-16T02:09:47.779Z
 ---
 
-# Movements That Move
-Links: [Amazon.com Link](https://smile.amazon.com/Movements-That-Move-Robert-Reach/dp/1936812185/ref=sr_1_1?dchild=1&keywords=movements+that+move&qid=1608483790&sr=8-1)
-
 ## Bibliography
     Reach, Robert M. 2016. _Movements That Move_. ChurchSmart Resources.
 

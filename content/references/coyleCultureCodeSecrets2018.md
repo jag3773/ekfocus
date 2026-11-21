@@ -32,9 +32,6 @@ publish: true
 modified: 2026-11-17T22:40:57.126Z
 ---
 
-# The Culture Code
-Links: [Amazon.com Link](https://www.amazon.com/Culture-Code-Secrets-Highly-Successful/dp/0804176981/ref=sr_1_1?dchild=1&keywords=the+culture+code&qid=1608481466&s=books&sr=1-1)
-
 ## Bibliography
     Coyle, Daniel. 2018. _The Culture Code: The Secrets of Highly Successful Groups_. New York: Bantam.
 

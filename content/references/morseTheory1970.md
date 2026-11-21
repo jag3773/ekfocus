@@ -30,8 +30,6 @@ publish: true
 modified: 2026-11-17T22:52:27.529Z
 ---
 
-# Beyond Theory Y
-
 ## Bibliography
     Morse, John J., and Jay W. Lorsch. 1970. “Beyond Theory Y.” _Harvard Business Review_, May 1, 1970. [https://hbr.org/1970/05/beyond-theory-y](https://hbr.org/1970/05/beyond-theory-y).
 

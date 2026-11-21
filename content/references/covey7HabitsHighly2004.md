@@ -31,8 +31,6 @@ publish: true
 modified: 2026-11-16T01:39:22.807Z
 ---
 
-# The 7 habits of highly effective people
-
 ## Bibliography
     Covey, Stephen R. 2004. _The 7 Habits of Highly Effective People: Restoring the Character Ethic_. Rev. ed. New York: Free Press.
 

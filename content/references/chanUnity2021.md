@@ -22,9 +22,6 @@ publish: true
 modified: 2026-11-16T01:39:18.963Z
 ---
 
-# Until Unity
-Links: [Amazon.com Link](https://smile.amazon.com/Until-Unity-Francis-Chan-ebook/dp/B08NY4Z1DG/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1641752106&sr=8-1)
-
 ## Bibliography
     Chan, Francis. 2021. _Until Unity_. David C Cook.
 

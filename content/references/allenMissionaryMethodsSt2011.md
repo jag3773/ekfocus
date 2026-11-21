@@ -66,9 +66,6 @@ publish: true
 modified: 2026-11-17T22:16:44.024Z
 ---
 
-# Missionary Methods
-Links: [Amazon.com Link](https://smile.amazon.com/Missionary-Methods-St-Pauls-Ours-ebook/dp/B006DJYL7U/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1608483825&sr=8-1-spons)
-
 ## Bibliography
     Allen, Roland. 2011. _Missionary Methods: St. Paul’s or Ours?_ GLH Publishing.
 

@@ -53,8 +53,6 @@ publish: true
 modified: 2026-11-17T22:40:35.059Z
 ---
 
-# The God who makes himself known
-
 ## Bibliography
     Blackburn, W. Ross. 2012. _The God Who Makes Himself Known: The Missionary Heart of the Book of Exodus_. New Studies in Biblical Theology 28. Downers Grove, Ill: Apollos.
 

@@ -28,9 +28,6 @@ publish: true
 modified: 2026-11-17T22:23:19.553Z
 ---
 
-# The Unseen Realm
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0141QB9XA?storeType=ebooks&pf_rd_p=114af915-8ac1-4c2e-b2e9-571a645b5906&pf_rd_r=JC4V9S67QHHQAMZ1Q1KV&pd_rd_wg=Wp5uf&pd_rd_i=B0141QB9XA&ref_=dbs_f_def_rwt_wigo_cp_recs_wigo_0&pd_rd_w=BLUWt&content-id=amzn1.sym.114af915-8ac1-4c2e-b2e9-571a645b5906&pd_rd_r=da7695b0-d48f-457d-b5c9-a67bcabf07d2)
-
 ## Bibliography
     Heiser, Michael S. 2015. _The Unseen Realm: Recovering the Supernatural Worldview of the Bible_. Lexham Press.
 

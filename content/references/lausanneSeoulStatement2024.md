@@ -26,8 +26,6 @@ publish: true
 modified: 2026-11-17T22:49:40.723Z
 ---
 
-# The Seoul Statement
-
 ## Bibliography
     Lausanne, Congress. 2024. “The Seoul Statement.” Lausanne Movement. September 2024. [https://lausanne.org/statement/the-seoul-statement](https://lausanne.org/statement/the-seoul-statement).
 

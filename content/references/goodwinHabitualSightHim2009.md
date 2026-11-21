@@ -27,8 +27,6 @@ publish: true
 modified: 2026-11-17T23:11:13.931Z
 ---
 
-# A habitual sight of Him
-
 ## Bibliography
     Goodwin, Thomas, Joel R. Beeke, and Mark Jones. 2009. _A Habitual Sight of Him: The Christ-Centered Piety of Thomas Goodwin_. Profiles in Reformed Spirituality. Grand Rapids, Mich: Reformation Heritage Books.
 

@@ -23,8 +23,6 @@ publish: true
 modified: 2026-11-17T23:10:09.587Z
 ---
 
-# The complete green letters
-
 ## Bibliography
     Stanford, Miles J. 1983. _The Complete Green Letters_. Clarion Classics. Grand Rapids, Mich: Zondervan Pub. House.
 

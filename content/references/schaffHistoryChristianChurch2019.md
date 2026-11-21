@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-16T01:40:36.672Z
 ---
 
-# History of the Christian Church
-
 ## Bibliography
     Schaff, Philip. 2019. _History of the Christian Church_. Forgotten Books. [http://www.vlebooks.com/vleweb/product/openreader?id=none&isbn=9780243640317](http://www.vlebooks.com/vleweb/product/openreader?id=none&isbn=9780243640317).
 

@@ -25,8 +25,6 @@ publish: true
 modified: 2026-11-17T22:22:05.811Z
 ---
 
-# Start with why
-
 ## Bibliography
     Sinek, Simon. 2009. _Start with Why: How Great Leaders Inspire Everyone to Take Action_. New York: Portfolio.
 

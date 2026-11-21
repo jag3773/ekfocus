@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-18T00:06:37.257Z
 ---
 
-# Holiness
-
 ## Bibliography
     Webster, John. 2003. _Holiness_. Grand Rapids, Mich: W.B. Eerdmans Pub.
 

@@ -19,8 +19,6 @@ publish: true
 modified: 2026-11-16T01:39:24.887Z
 ---
 
-# Jerusalem Council II Leadership Guide
-
 ## Bibliography
     Davis, James O. 2025. “Jerusalem Council II Leadership Guide.” August, 109.
 

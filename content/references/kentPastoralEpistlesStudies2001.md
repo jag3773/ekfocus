@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T23:13:19.062Z
 ---
 
-# The Pastoral Epistles
-
 ## Bibliography
     Kent, Homer Austin. 2001. _The Pastoral Epistles: Studies in 1 and 2 Timothy and Titus_. Winona Lake: BMH Books.
 

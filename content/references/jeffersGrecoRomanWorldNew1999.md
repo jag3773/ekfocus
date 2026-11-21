@@ -20,9 +20,6 @@ publish: true
 modified: 2026-11-15T19:37:28.036Z
 ---
 
-# The Greco-Roman World of the New Testament Era
-Links: [Amazon.com Link](https://www.amazon.com/Greco-Roman-World-New-Testament-Era/dp/0830815899)
-
 ## Bibliography
     Jeffers, James S. 1999. _The Greco-Roman World of the New Testament Era: Exploring the Background of Early Christianity_. IVP Academic.
 

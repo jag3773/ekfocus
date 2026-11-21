@@ -21,9 +21,6 @@ publish: true
 modified: 2026-11-16T01:39:27.458Z
 ---
 
-# The Common Rule
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0B7KRDQ6T/ref=x_gr_bb_kindle?caller=Goodreads&tag=x_gr_bb_kindle-20)
-
 ## Bibliography
     Earley, Justin Whitmel. 2023. _The Common Rule: Habits of Purpose for an Age of Distraction_. IVP.
 

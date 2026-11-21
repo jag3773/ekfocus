@@ -27,8 +27,6 @@ publish: true
 modified: 2026-11-17T23:17:15.289Z
 ---
 
-# Decision making and the will of God
-
 ## Bibliography
     Friesen, Garry, and J. Robin Maxson. 2004. _Decision Making and the Will of God_. 25th anniversary ed., rev.Updated. Sisters, Ore: Multnomah Publishers.
 

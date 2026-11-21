@@ -31,9 +31,6 @@ publish: true
 modified: 2026-11-17T22:51:03.922Z
 ---
 
-# Thinking in Systems
-Links: [Amazon.com Link](https://www.amazon.com/Thinking-Systems-Donella-H-Meadows-ebook/dp/B005VSRFEA/ref=sr_1_1?dchild=1&keywords=thinking+in+systems&qid=1633114019&s=digital-text&sr=1-1)
-
 ## Bibliography
     Meadows, Donella H. 2008. _Thinking in Systems: International Bestseller_. Edited by Diana Wright. Illustrated edition. Chelsea Green Publishing.
 

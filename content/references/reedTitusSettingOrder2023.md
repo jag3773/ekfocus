@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-16T01:40:30.640Z
 ---
 
-# Titus: Setting in Order What Remains in the Churches
-
 ## Bibliography
     Reed, Jeff. 2023. _Titus: Setting in Order What Remains in the Churches_. Mastering the Scriptures.
 

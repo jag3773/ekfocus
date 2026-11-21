@@ -29,8 +29,6 @@ publish: true
 modified: 2026-11-17T23:10:40.770Z
 ---
 
-# Lexical aids for students of New Testament Greek
-
 ## Bibliography
     Metzger, Bruce M. 1998. _Lexical Aids for Students of New Testament Greek_. 3rd ed. Grand Rapids, Mich: Baker Books.
 

@@ -12,4 +12,5 @@ ingested: 2026-11-15
 publish: true
 modified: 2026-11-15T20:16:57.146Z
 ---
-# The Advance of Christianity through the Centuries
+
+Wm. B. Eerdmans Publishing Company, 1968.

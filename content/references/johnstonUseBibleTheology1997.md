@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T22:41:07.741Z
 ---
 
-# The Use of the Bible in theology/evangelical options
-
 ## Bibliography
     Johnston, Robert K. 1997. _The Use of the Bible in Theology/Evangelical Options_. Eugene, Or.: Wipf and Stock.
 

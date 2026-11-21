@@ -68,9 +68,6 @@ publish: true
 modified: 2026-11-16T01:39:52.150Z
 ---
 
-# Reframation
-Links: [Amazon.com Link](https://smile.amazon.com/Reframation-Seeing-Mission-Through-Reenchanted-ebook/dp/B07WRLVZRL)
-
 ## Bibliography
     Hirsch, Alan, Mark Nelson, Danielle Strickland, and Michael Frost. 2019. _Reframation: Seeing God, People, and Mission Through Reenchanted Frames_. 100 Movements Publishing.
 

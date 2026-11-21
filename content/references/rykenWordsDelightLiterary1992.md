@@ -39,8 +39,6 @@ publish: true
 modified: 2026-11-18T02:47:55.693Z
 ---
 
-# Words of delight
-
 ## Bibliography
     Ryken, Leland, and Leland Ryken. 1992. _Words of Delight: A Literary Introduction to the Bible_. 2nd ed. Grand Rapids, Mich: Baker Book House.
 

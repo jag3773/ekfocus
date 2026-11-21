@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:32:50.430Z
 ---
 
-# Technopoly
-
 ## Bibliography
     Postman, Neil. 1993. _Technopoly: The Surrender of Culture to Technology_. 1st Vintage Books ed. New York: Vintage Books.
 

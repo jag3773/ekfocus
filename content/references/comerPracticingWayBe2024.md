@@ -23,9 +23,6 @@ publish: true
 modified: 2026-11-16T01:39:21.974Z
 ---
 
-# Practicing the Way
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0BSL2JSBB/ref=x_gr_bb_kindle?caller=Goodreads&tag=x_gr_bb_kindle-20)
-
 ## Bibliography
     Comer, John Mark. 2024. _Practicing the Way: Be with Jesus. Become like Him. Do as He Did._ WaterBrook.
 

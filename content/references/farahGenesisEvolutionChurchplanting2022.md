@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-17T22:14:37.937Z
 ---
 
-# The genesis and evolution of church-planting movements missiology
-
 ## Bibliography
     Farah, Warrick. 2022. “The Genesis and Evolution of Church-Planting Movements Missiology.” _Missiology: An International Review_ 50 (4): 349.
 

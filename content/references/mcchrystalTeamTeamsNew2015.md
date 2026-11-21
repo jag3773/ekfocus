@@ -34,9 +34,6 @@ publish: true
 modified: 2026-11-17T22:49:46.737Z
 ---
 
-# Team of Teams
-Links: [Amazon.com Link](https://smile.amazon.com/Team-Teams-Rules-Engagement-Complex-ebook/dp/B00KWG9OF4/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=1608481998&sr=8-1)
-
 ## Bibliography
     McChrystal, Stanley, Tantum Collins, David Silverman, and Chris Fussell. 2015. _Team of Teams: New Rules of Engagement for a Complex World_. 1st edition. Portfolio.
 

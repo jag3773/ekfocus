@@ -28,8 +28,6 @@ publish: true
 modified: 2026-11-18T00:06:27.139Z
 ---
 
-# The Solution of Choice
-
 ## Bibliography
     Warner, Marcus, and Jim Wilder. 2018. _The Solution of Choice_.
 

@@ -22,8 +22,6 @@ publish: true
 modified: 2026-11-17T23:13:19.085Z
 ---
 
-# Surprised by joy.
-
 ## Bibliography
     Lewis, C. S. 1998. _Surprised by Joy._ London: Fount.
 

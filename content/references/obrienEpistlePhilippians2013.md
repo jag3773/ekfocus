@@ -20,9 +20,6 @@ publish: true
 modified: 2026-11-15T19:37:29.786Z
 ---
 
-# The Epistle to the Philippians
-Links: [Amazon.com Link](https://www.amazon.com/Epistle-Philippians-International-Testament-Commentary/dp/0802872131)
-
 ## Bibliography
     O’Brien, Peter T. 2013. _The Epistle to the Philippians_. Eerdmans.
 

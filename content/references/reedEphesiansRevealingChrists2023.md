@@ -40,8 +40,6 @@ publish: true
 modified: 2026-11-16T01:40:29.097Z
 ---
 
-# Ephesians: Revealing Christ's Grand Strategy–The Church
-
 ## Bibliography
     Reed, Jeff. 2023. _Ephesians: Revealing Christ’s Grand Strategy–The Church_. Mastering the Scriptures.
 

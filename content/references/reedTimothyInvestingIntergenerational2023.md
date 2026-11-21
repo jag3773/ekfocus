@@ -35,8 +35,6 @@ publish: true
 modified: 2026-11-16T01:40:30.408Z
 ---
 
-# 2 Timothy: Investing in Intergenerational Apostolic Leadership
-
 ## Bibliography
     Reed, Jeff. 2023. _2 Timothy: Investing in Intergenerational Apostolic Leadership_. Mastering the Scriptures.
 

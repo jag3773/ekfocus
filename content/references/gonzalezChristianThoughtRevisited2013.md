@@ -27,9 +27,6 @@ publish: true
 modified: 2026-11-17T22:09:16.038Z
 ---
 
-# Christian Thought Revisited
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B00BWRH4TK/ref=kinw_myk_ro_title)
-
 ## Bibliography
     Gonzalez, Justo L. 2013. _Christian Thought Revisited: Three Types of Theology_. Revised ed. edition. ORBIS.
 

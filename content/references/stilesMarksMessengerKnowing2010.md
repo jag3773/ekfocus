@@ -24,8 +24,6 @@ publish: true
 modified: 2026-11-17T23:35:40.573Z
 ---
 
-# Marks of the messenger
-
 ## Bibliography
     Stiles, J. Mack. 2010. _Marks of the Messenger: Knowing, Living, and Speaking the Gospel_. Downers Grove, Ill: IVP Books.
 

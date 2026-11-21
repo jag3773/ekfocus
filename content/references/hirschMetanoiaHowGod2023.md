@@ -30,9 +30,6 @@ publish: true
 modified: 2026-11-17T22:23:55.641Z
 ---
 
-# Metanoia
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0BZJ99TSJ/ref=x_gr_bb_amazon?ie=UTF8&tag=x_gr_bb_amazon-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=B0BZJ99TSJ&SubscriptionId=1MGPYB6YW3HWK55XCGG2)
-
 ## Bibliography
     Hirsch, Alan, and Rob Kelly. 2023. _Metanoia: How God Radically Transforms People, Churches, and Organizations From the Inside Out_. 100 Movements Publishing.
 

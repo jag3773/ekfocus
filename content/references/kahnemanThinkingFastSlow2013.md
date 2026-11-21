@@ -35,9 +35,6 @@ publish: true
 modified: 2026-11-17T22:47:09.700Z
 ---
 
-# Thinking, Fast and Slow
-Links: [Amazon.com Link](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555/ref=sr_1_3?crid=D0VBJIINMBT6&dchild=1&keywords=thinking+fast+and+slow&qid=1608425290&sprefix=thinking+fast%2Caps%2C195&sr=8-3)
-
 ## Bibliography
     Kahneman, Daniel. 2013. _Thinking, Fast and Slow_. 1st edition. New York: Farrar, Straus and Giroux.
 

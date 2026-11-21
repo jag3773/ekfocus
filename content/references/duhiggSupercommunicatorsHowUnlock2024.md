@@ -26,9 +26,6 @@ publish: true
 modified: 2026-11-17T23:42:10.216Z
 ---
 
-# Supercommunicators
-Links: [Amazon.com Link](https://www.amazon.com/gp/product/B0C5VBDC65/ref=x_gr_bb_kindle?caller=Goodreads&tag=x_gr_bb_kindle-20)
-
 ## Bibliography
     Duhigg, Charles. 2024. _Supercommunicators: How to Unlock the Secret Language of Connection_. Random House.
 

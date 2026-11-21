@@ -20,8 +20,6 @@ publish: true
 modified: 2026-11-18T02:52:50.880Z
 ---
 
-# Domestic Space and Families in Early Christianity: Editors’ Introduction
-
 ## Metadata
 
 * Authors:: [[Margaret MacDonald]], [[Halvor Moxnes]]

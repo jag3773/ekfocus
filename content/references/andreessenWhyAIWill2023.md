@@ -54,8 +54,6 @@ publish: true
 modified: 2026-11-17T23:11:58.705Z
 ---
 
-# Why AI Will Save The World
-
 ## Bibliography
     Andreessen, Marc. 2023. “Why AI Will Save The World.” Substack newsletter. _Marc Andreessen Substack_, June 6. [https://pmarca.substack.com/p/why-ai-will-save-the-world](https://pmarca.substack.com/p/why-ai-will-save-the-world).
 
