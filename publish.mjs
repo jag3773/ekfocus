@@ -79,10 +79,117 @@ for (const file of walk(VAULT)) {
 }
 
 // --- pass 1.5: auto-publish zotero references linked from published notes
-// Only the part above the annotations section goes out (title, metadata,
-// bibliography, abstract). One level deep: links inside a reference's own
-// text don't pull in further references.
+// A link publishes the reference, never the work. Keep Bibliography, Citekey,
+// Abstract, and Metadata. Drop clipped articles, scraped pages, highlights,
+// and annotation dumps. One level deep: links inside a reference don't pull
+// further references.
 const ANNOTATIONS_HEADING = /^## (?:Extracted )?Annotations\b.*$/m
+const KEEP_SECTION = /^## (Bibliography|Citekey|Abstract|Metadata)\b/
+const DEAD_LINE =
+  /^>?\s*[-*]\s*(Attachments::|PDF Attachments\s*$)/ 
+
+function unquoteYaml(s) {
+  const t = s.trim()
+  if ((t.startsWith('"') && t.endsWith('"')) || (t.startsWith("'") && t.endsWith("'")))
+    return t.slice(1, -1)
+  return t
+}
+
+function fmValue(fm, key) {
+  const m = fm.match(new RegExp("^" + key + ":[ \t]*([^\n]*)$", "m"))
+  if (!m) return ""
+  const v = m[1].trim()
+  if (!v || v === "|" || v === ">" || v === "|-" || v === ">-") return ""
+  return unquoteYaml(v)
+}
+
+function fmList(fm, key) {
+  const out = []
+  let on = false
+  for (const line of fm.split("\n")) {
+    if (new RegExp(`^${key}:`).test(line)) {
+      const rest = line.replace(new RegExp("^" + key + ":[ \t]*"), "")
+      if (rest && !["|", ">", "|-", ">-"].includes(rest)) out.push(unquoteYaml(rest))
+      on = true
+      continue
+    }
+    if (!on) continue
+    const item = line.match(/^\s+-\s+(.*)$/)
+    if (item) out.push(unquoteYaml(item[1]))
+    else if (/^\S/.test(line)) on = false
+  }
+  return out.filter(Boolean)
+}
+
+function citationCard(fm) {
+  const authors = fmList(fm, "authors")
+  const one = fmValue(fm, "author")
+  if (!authors.length && one) authors.push(one)
+  const year = fmValue(fm, "year") || (fmValue(fm, "published").match(/\d{4}/) || [""])[0]
+  const outlet = fmValue(fm, "publisher") || fmValue(fm, "journal")
+  const who = authors.join(", ")
+  const tail = [outlet, year].filter(Boolean).join(", ")
+  let line = who && tail ? `${who}. ${tail}` : who || tail
+  if (line && !/[.!?]$/.test(line)) line += "."
+  const bits = []
+  if (line) bits.push(line)
+  const desc = fmValue(fm, "description")
+  if (desc && desc.length <= 500 && !/^Read \d+ reviews\b/.test(desc)) bits.push(desc)
+  const url = fmValue(fm, "url") || fmValue(fm, "source")
+  if (/^https?:\/\//.test(url)) bits.push(`[Source](${url})`)
+  return bits.join("\n\n")
+}
+
+function zoteroReference(raw, name) {
+  let text = raw
+  if (!FRONTMATTER.test(text)) text = `---\ntitle: ${JSON.stringify(name)}\n---\n\n` + text
+  const fm = text.match(FRONTMATTER)[1]
+  let body = text.slice(text.match(FRONTMATTER)[0].length)
+  const ann = body.match(ANNOTATIONS_HEADING)
+  if (ann) body = body.slice(0, ann.index)
+
+  const kept = []
+  let keeping = false
+  for (const line of body.split("\n")) {
+    if (/^## /.test(line)) {
+      keeping = KEEP_SECTION.test(line)
+      if (keeping) kept.push(line)
+      continue
+    }
+    if (/^# /.test(line)) {
+      keeping = false
+      continue
+    }
+    if (keeping) kept.push(line)
+  }
+
+  let ref = kept
+    .join("\n")
+    .split("\n")
+    .filter((l) => !DEAD_LINE.test(l) && !l.includes("](zotero://") && !l.includes("](obsidian://"))
+    .join("\n")
+    .replace(/^%% Import Date:.*%%\s*$/m, "")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim()
+  if (!ref) ref = citationCard(fm)
+
+  let fmOut = fm
+  const title = fmValue(fm, "title")
+  if (title && /(?:\u2026|\.\.\.)$/.test(title)) {
+    const stem = title.replace(/(?:\u2026|\.\.\.)$/, "").trim()
+    const heads = [...raw.matchAll(/^#{1,3} (?!!\[)(.+?)\s*$/gm)].map((m) => m[1])
+    const better = heads.find((h) => h.length > title.length && h.startsWith(stem.slice(0, 24)))
+    if (better) fmOut = fm.replace(/^title:.*$/m, "title: " + JSON.stringify(better))
+  }
+
+  let extra = "publish: true" // required by the explicit-publish filter
+  if (!/^title:/m.test(fm)) {
+    const h1 = body.match(/^# (.+?)\s*$/m)
+    extra = `title: ${JSON.stringify(h1 ? h1[1] : name)}\n${extra}`
+  }
+  return { text: `---\n${fmOut}\n${extra}\n---\n\n${ref}\n` }
+}
+
 const linkedRefs = new Set()
 for (const { text } of notes) {
   for (const m of text.matchAll(/\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]/g)) {
@@ -92,30 +199,7 @@ for (const { text } of notes) {
 }
 for (const name of linkedRefs) {
   const { rel, file } = zoteroByName.get(name)
-  let text = fs.readFileSync(file, "utf8")
-  if (!FRONTMATTER.test(text)) text = `---\ntitle: "${name}"\n---\n\n` + text
-  const cut = text.match(ANNOTATIONS_HEADING)
-  if (cut) text = text.slice(0, cut.index).trimEnd() + "\n"
-  text = text
-    .split("\n")
-    // obsidian:// and zotero:// links are dead on the web — drop those lines
-    // (and the "PDF Attachments" list header left empty once they're gone)
-    .filter(
-      (l) =>
-        !/^>?\s*[-*]\s*(Attachments::|PDF Attachments\s*$)/.test(l) &&
-        !l.includes("](zotero://"),
-    )
-    .join("\n")
-    .replace(/^%% Import Date:.*%%\s*$/m, "")
-  // promote the body's first heading to the page title — citekey filenames
-  // are cryptic in search results, tabs, and listings
-  const h1 = text.match(/^# (.+?)\s*$/m)
-  let extra = "publish: true" // required by the explicit-publish filter
-  if (h1 && !/^title:/m.test(text.match(FRONTMATTER)[1])) {
-    text = text.replace(h1[0], "").replace(/\n{3,}/g, "\n\n")
-    extra = `title: ${JSON.stringify(h1[1])}\n${extra}`
-  }
-  text = text.replace(FRONTMATTER, (m, body) => `---\n${body}\n${extra}\n---`)
+  const { text } = zoteroReference(fs.readFileSync(file, "utf8"), name)
   notes.push({ rel, text, mtime: fs.statSync(file).mtime })
 }
 
