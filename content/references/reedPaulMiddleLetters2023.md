@@ -25,7 +25,7 @@ related:
   - "[[reedLifenLifeStewardship2003]]"
   - "[[bairdWhatKerygmaStudy1957]]"
   - "[[reedUneducatedApostles2018]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[reedEphesiansRevealingChrists2023]]"
   - "[[mcdonaldKerygmaDidacheArticulation1980]]"
   - "[[reedBILDEncyclicals2017]]"
@@ -35,7 +35,7 @@ related:
   - "[[reedSecondCorinthiansCorinthian2023]]"
   - "[[reedTitusSettingOrder2023]]"
 publish: true
-modified: 2026-11-16T01:40:30.011Z
+modified: 2026-11-21T22:01:00.388Z
 ---
 
 ## Bibliography

@@ -58,7 +58,7 @@ related:
   - "[[rushikDiscoveryBibleStudy2020]]"
   - "[[vosGatheringsThatAre2024]]"
   - "[[barabasiLinkedHowEverything2014]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[march01WhatChurchPlanting]]"
   - "[[joreStudyChurchHer2022]]"
   - "[[heiserUnseenRealmRecovering2015]]"
@@ -80,7 +80,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-18T00:09:32.641Z
+modified: 2026-11-21T22:01:00.458Z
 ---
 
 ## Bibliography

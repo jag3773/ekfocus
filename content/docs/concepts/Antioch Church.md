@@ -7,7 +7,7 @@ aliases:
 tags:
   - church
   - early-church
-modified: 2026-11-14T20:32:41.254Z
+modified: 2026-11-21T22:01:00.586Z
 ---
 
 # Antioch Church
@@ -83,7 +83,7 @@ The Antioch church established patterns that shaped the rest of the New Testamen
 - [[gonzalezChristianThoughtRevisited2013]]  -  Identifies Antioch as one of the main centers of theological reflection and literary activity in the early centuries.
 - [[kreiderPatientFermentEarly2016]]  -  Discusses Antioch's role in the patient, cross-cultural ferment that characterized early Christian growth.
 - [[parks2414Testimony2019]]  -  References Antioch in the context of movement multiplication and the 24:14 testimony.
-- [[reedGlobalPentacostalismSpirit2019]]  -  References Antioch as a model for Spirit-led cross-cultural expansion.
+- [[reedGlobalPentecostalismSpirit2019]]  -  References Antioch as a model for Spirit-led cross-cultural expansion.
 - [Church of Antioch  -  Wikipedia](https://en.wikipedia.org/wiki/Church_of_Antioch)
 - [What is the history and significance of the church at Antioch?  -  GotQuestions.org](https://www.gotquestions.org/church-at-Antioch.html)
 - [Antioch: Where Jesus' Followers Were First Called Christians  -  Christianity.com](https://www.christianity.com/wiki/bible/what-is-the-significance-of-antioch-in-the-bible.html)

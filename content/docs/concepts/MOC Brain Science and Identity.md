@@ -1,6 +1,6 @@
 ---
 publish: true
-modified: 2026-11-17T22:46:38.322Z
+modified: 2026-11-22T10:12:05.754Z
 ---
 
 ## Definition
@@ -40,3 +40,5 @@ The practical upshot is that transformation through information transfer alone d
 - [[2026-11-17 Tension - Sinek Grounds the Golden Circle in Limbic-Brain Biology That Neuroscience Has Moved Past]]: Sinek's limbic-brain claim set against the vault's hemisphere sources ([[sinekStartWhyHow2009]])
 - [[The Other Half of Church - Summary]]: [[hendricksOtherHalfChurch2020|Hendricks and Wilder]] apply right-brain relational neuroscience to church life
 - [[Hemisphere Hypothesis]]: concept file for McGilchrist's divided-brain thesis
+- [[2026-11-22 A Challenge to a Cherished Belief Registers in the Brain Like a Physical Attack]]: belief threat in the brain
+- [[2026-11-22 Damasio's Patient Elliot Shows Emotion Makes Decisions Possible]]

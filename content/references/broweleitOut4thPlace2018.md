@@ -49,7 +49,7 @@ related:
   - "[[watsonContagiousDisciplemakingLeading2014]]"
   - "[[reedUneducatedApostles2018]]"
   - "[[rushikDiscoveryBibleStudy2020]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[march01WhatChurchPlanting]]"
   - "[[fordStarfishSpiritUnleashing2021]]"
   - "[[johnBhojpuriBreakthroughMovement2019]]"
@@ -64,7 +64,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-16T01:39:14.877Z
+modified: 2026-11-21T22:01:00.445Z
 ---
 
 ## Bibliography

@@ -55,7 +55,7 @@ related:
   - "[[reedUneducatedApostles2018]]"
   - "[[rushikDiscoveryBibleStudy2020]]"
   - "[[vosGatheringsThatAre2024]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[march01WhatChurchPlanting]]"
   - "[[johnsonKeyPrayerPoints2022]]"
   - "[[tasseCabbagesDesertHow2024]]"
@@ -77,7 +77,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-17T22:22:26.039Z
+modified: 2026-11-21T22:01:00.521Z
 ---
 
 ## Bibliography

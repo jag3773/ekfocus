@@ -11,7 +11,7 @@ year: 2012
 publisher: Crossway
 collections:
   - "[[Church]]"
-status: reviewing
+status: processed
 attachments:
   - "[[svigelRetroChristianityReclaimingForgotten2012.pdf]]"
 highlights: 94
@@ -44,7 +44,7 @@ related:
   - "[[watsonContagiousDisciplemakingLeading2014]]"
   - "[[reedUneducatedApostles2018]]"
   - "[[rushikDiscoveryBibleStudy2020]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[march01WhatChurchPlanting]]"
   - "[[fordStarfishSpiritUnleashing2021]]"
   - "[[johnBhojpuriBreakthroughMovement2019]]"
@@ -59,7 +59,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-16T01:40:44.629Z
+modified: 2026-11-21T22:01:00.534Z
 ---
 
 ## Bibliography

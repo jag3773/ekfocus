@@ -16,7 +16,7 @@ collections:
   - "[[Church]]"
 tags:
   - Reviewed-in-2026
-status: reviewing
+status: processed
 attachments:
   - "[[hirschReframationSeeingGod2019.pdf]]"
 highlights: 162
@@ -49,7 +49,7 @@ related:
   - "[[watsonContagiousDisciplemakingLeading2014]]"
   - "[[reedUneducatedApostles2018]]"
   - "[[rushikDiscoveryBibleStudy2020]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[march01WhatChurchPlanting]]"
   - "[[fordStarfishSpiritUnleashing2021]]"
   - "[[johnBhojpuriBreakthroughMovement2019]]"
@@ -65,7 +65,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-16T01:39:52.150Z
+modified: 2026-11-21T22:01:00.373Z
 ---
 
 ## Bibliography

@@ -12,11 +12,11 @@ year: 2015
 publisher: B&H Books
 collections:
   - "[[Church]]"
-status: reviewing
+status: processed
 attachments:
   - "[[christophersonKingdomFirstStarting2015.pdf]]"
-highlights: 222
-last_highlighted: 2026-11-14
+highlights: 221
+last_highlighted: 2026-11-21
 added: 2021-06-27
 zotero: zotero://select/library/items/8KP5SH68
 related:
@@ -49,7 +49,7 @@ related:
   - "[[watsonContagiousDisciplemakingLeading2014]]"
   - "[[reedUneducatedApostles2018]]"
   - "[[rushikDiscoveryBibleStudy2020]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[march01WhatChurchPlanting]]"
   - "[[johnsonKeyPrayerPoints2022]]"
   - "[[fordStarfishSpiritUnleashing2021]]"
@@ -65,7 +65,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-16T01:39:20.548Z
+modified: 2026-11-21T22:01:00.484Z
 ---
 
 ## Bibliography

@@ -50,7 +50,7 @@ related:
   - "[[indiongcoWhatMakesChurch2026]]"
   - "[[reedUneducatedApostles2018]]"
   - "[[rushikDiscoveryBibleStudy2020]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[march01WhatChurchPlanting]]"
   - "[[tasseCabbagesDesertHow2024]]"
   - "[[fordStarfishSpiritUnleashing2021]]"
@@ -69,7 +69,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-18T02:48:35.843Z
+modified: 2026-11-21T22:01:00.338Z
 ---
 
 ## Bibliography

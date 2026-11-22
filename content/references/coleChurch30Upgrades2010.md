@@ -12,7 +12,7 @@ year: 2010
 publisher: Wiley
 collections:
   - "[[Church]]"
-status: reviewing
+status: processed
 attachments:
   - "[[coleChurch30Upgrades2010.pdf]]"
 highlights: 328
@@ -45,7 +45,7 @@ related:
   - "[[watsonContagiousDisciplemakingLeading2014]]"
   - "[[reedUneducatedApostles2018]]"
   - "[[rushikDiscoveryBibleStudy2020]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[march01WhatChurchPlanting]]"
   - "[[fordStarfishSpiritUnleashing2021]]"
   - "[[johnBhojpuriBreakthroughMovement2019]]"
@@ -60,7 +60,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-16T01:39:21.465Z
+modified: 2026-11-21T22:01:00.471Z
 ---
 
 ## Bibliography

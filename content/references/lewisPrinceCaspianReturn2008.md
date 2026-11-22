@@ -7,6 +7,7 @@ type: book
 title: 'Prince Caspian: The Return to Narnia'
 authors:
 - '[[C. S. Lewis]]'
+illustrators:
 - '[[Pauline Baynes]]'
 year: 2008
 publisher: HarperCollins
@@ -16,7 +17,7 @@ added: 2020-12-20
 ingested: 2026-11-17
 zotero: zotero://select/library/items/58YG3NHV
 publish: true
-modified: 2026-11-17T23:12:28.349Z
+modified: 2026-11-21T20:14:57.778Z
 ---
 
 ## Bibliography

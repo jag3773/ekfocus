@@ -2,7 +2,7 @@
 cssclass: literature-note
 aliases:
   - Global Pentecostalism and the Spirit
-citekey: reedGlobalPentacostalismSpirit2019
+citekey: reedGlobalPentecostalismSpirit2019
 type: book
 title: Global Pentecostalism and the Spirit
 authors:
@@ -17,7 +17,7 @@ tags:
   - Reviewed-in-2024
 status: processed
 attachments:
-  - "[[reedGlobalPentacostalismSpirit2019.pdf]]"
+  - "[[reedGlobalPentecostalismSpirit2019.pdf]]"
 highlights: 17
 last_highlighted: 2024-07-21
 added: 2024-07-16
@@ -79,13 +79,13 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-18T02:49:29.694Z
+modified: 2026-11-21T22:01:00.361Z
 ---
 
 ## Bibliography
     Reed, Jeff. 2019. _Global Pentacostalism and the Spirit_. The Encyclicals. BILD International.
 
 ## Citekey
-    [[reedGlobalPentacostalismSpirit2019]]
+    [[reedGlobalPentecostalismSpirit2019]]
 ## Abstract
 THE PROGRESS OF THE GOSPEL IN THE 21ST CENTURY

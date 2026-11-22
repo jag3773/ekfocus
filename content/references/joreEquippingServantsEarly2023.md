@@ -30,13 +30,13 @@ related:
   - "[[davisResponseTimJores2024]]"
   - "[[thiseltonHermeneuticsIntroduction2009]]"
   - "[[reedUneducatedApostles2018]]"
-  - "[[reedGlobalPentacostalismSpirit2019]]"
+  - "[[reedGlobalPentecostalismSpirit2019]]"
   - "[[joreStudyChurchHer2022]]"
   - "[[wrightLastWordScripture2006]]"
   - "[[kansascityundergroundUpsideKingdomEquipping2025]]"
   - "[[joreEquippingServantsEarly2025]]"
 publish: true
-modified: 2026-11-17T22:47:22.701Z
+modified: 2026-11-21T22:01:00.417Z
 ---
 
 ## Bibliography
