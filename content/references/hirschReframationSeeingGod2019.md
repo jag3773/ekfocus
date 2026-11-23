@@ -17,6 +17,7 @@ collections:
 tags:
   - Reviewed-in-2026
 status: processed
+ingested: 2026-11-22
 attachments:
   - "[[hirschReframationSeeingGod2019.pdf]]"
 highlights: 162
@@ -65,7 +66,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-21T22:01:00.373Z
+modified: 2026-11-22T16:56:47.034Z
 ---
 
 ## Bibliography

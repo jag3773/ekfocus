@@ -13,6 +13,7 @@ publisher: Wiley
 collections:
   - "[[Church]]"
 status: processed
+ingested: 2026-11-22
 attachments:
   - "[[coleChurch30Upgrades2010.pdf]]"
 highlights: 328
@@ -60,7 +61,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-21T22:01:00.471Z
+modified: 2026-11-22T16:56:47.030Z
 ---
 
 ## Bibliography

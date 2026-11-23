@@ -7,7 +7,7 @@ aliases:
 tags:
   - church
   - early-church
-modified: 2026-11-21T22:01:00.586Z
+modified: 2026-11-22T16:50:26.108Z
 ---
 
 # Antioch Church
@@ -92,3 +92,4 @@ The Antioch church established patterns that shaped the rest of the New Testamen
 - [[2026-11-14 Early Evangelism Radiated Outward From Hot Centers Like Antioch and Ephesus]]: Antioch as one of Green's hot centers
 - [[2026-11-14 A Missionary Call Needs Outward Confirmation by the Church as Well as Inward Conviction]]: Griffiths on church-confirmed sending
 - [[2026-11-14 Tension - Boer's Spirit-Driven Mission Versus the Great Commission as Command]]: Antioch as the passage that holds command and Spirit together
+- [[2026-11-22 Cole Reads Acts as Several Church Models and Ranks Ephesus Above Jerusalem]]: Cole on Antioch as the first multiethnic, sending church ([[coleChurch30Upgrades2010|Church 3.0]])

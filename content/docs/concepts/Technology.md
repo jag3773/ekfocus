@@ -2,7 +2,7 @@
 publish: true
 tags:
   - technology
-modified: 2026-11-17T23:32:53.767Z
+modified: 2026-11-22T16:44:35.911Z
 ---
 
 Technology is the making and use of tools, techniques and systems to extend human reach. The vault reads it two ways at once. Theologically, making things is part of the creation mandate, and the biblical story moves from a garden to a city. Critically, no tool is neutral: each medium reshapes the people who use it and the ecology it enters, and it can extend ministry without replacing embodied disciple-making. This is the hub; specific threads live in the notes and MOCs below.
@@ -26,3 +26,4 @@ Technology is the making and use of tools, techniques and systems to extend huma
 - [[andreessenWhyAIWill2023]]: Andreessen's techno-optimist case that AI amplifies human intelligence and will make nearly everything better
 - [[Postman Defines Technopoly as Culture Surrendered to Technology]]: Postman's stages from tool-using culture to technopoly ([[postmanTechnopolySurrenderCulture1993]])
 - [[2026-11-17 Tension - Nieuwhof's Digital-First Church Versus the Vault's Embodied Relational Church]]: digital-first church tested against embodied disciple-making
+- [[2026-11-22 Lateral Thinking With Withered Technology Finds New Uses for Mature Tools]]: lateral thinking with withered technology

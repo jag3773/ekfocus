@@ -1,6 +1,6 @@
 ---
 publish: true
-modified: 2026-11-17T23:45:58.652Z
+modified: 2026-11-22T16:53:25.241Z
 ---
 
 The posture of recognizing your dependence on God and placing others' needs alongside your own. Andrew Murray calls it "the root of every virtue" and the defining mark of Christ's character. Jesus washed feet ([[John 13#13:14-15|John 13:14-15]]), emptied himself of divine prerogatives ([[Philippians 2#2:5-8|Philippians 2:5-8]]), and told his followers that the greatest among them serves ([[Mark 10#10:43-44|Mark 10:43-44]]).
@@ -36,3 +36,6 @@ Humility shows up in community as "unity of mind" ([[1 Peter 3#3:8|1 Peter 3:8]]
 - [[Knowledge Tempts the Steward Toward a False Certainty That Breeds Pride]]: pride's route through knowledge ([[hirstCallingKnowledgeSteward2016]])
 - [[Pride and Self-Will Are the Root of Every Sin and Humility Is the Essence of Christ's Life]]: Murray's later restatement ([[murrayMasterIndwelling2013]])
 - [[hansenUnoffendableHowJust2023|Unoffendable]]: Hansen ties our sense of entitlement to anger to how righteous we think we are; see [[Self-Forgetfulness Is the Resource for Forgiving Others Not Willpower]]
+- [[2026-11-22 To Tell a Success Story Malign Yourself and Shrink the Win]]: Dicks on Proverbs 27:2 and telling a win
+- [[2026-11-22 Gallagher Prescribes Humility Through Small Deliberate Acts]]
+- [[2026-11-22 Muller Refused to Let Fear of Pride Stop the Work]]

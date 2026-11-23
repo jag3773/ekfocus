@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-01-04
-modified: 2026-11-18T00:11:08.777Z
+modified: 2026-11-22T16:51:11.668Z
 ---
 
 - Dodd's [[doddApostolicPreachingIts1937|The apostolic preaching and its developments]] covers what he thinks the kerygma is in detail, especially early in the book. Not so much the act of preaching but the message. Not so much teaching or exhortation but gospel proclamation.
@@ -40,3 +40,4 @@ modified: 2026-11-18T00:11:08.777Z
 - [[First Corinthians 15 Is the Seed From Which the Rule of Faith and the Nicene Creed Grew]]: the kerygma text as the root of the creeds
 - [[Stiles Ties Healthy Evangelism to the Character of the Messenger]]: [[stilesMarksMessengerKnowing2010|Stiles]] warns against adding to or subtracting from the gospel message
 - [[Christ Crucified (Spurgeon) - Summary]]: Spurgeon's 1858 sermon on 1 Corinthians 1:23-24 equates preaching Christ crucified with Calvinist doctrine, a narrower kerygma than the vault's ([[spurgeonChristCrucified1858]]).
+- [[Rule of Faith]]: the second-century summary of the apostolic preaching; Webber pairs kerygma, catechesis and didascalia ([[webberCommonRootsOriginal2009|Common Roots]], p. 208)

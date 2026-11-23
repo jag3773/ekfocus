@@ -1,6 +1,6 @@
 ---
 publish: true
-modified: 2026-07-15T18:03:39.253Z
+modified: 2026-11-22T16:53:33.041Z
 ---
 
 The Dunning-Kruger Effect is a cognitive bias in which people with limited knowledge or competence in a given domain greatly overestimate their own ability, while experts tend to underestimate theirs. Documented by psychologists David Dunning and Justin Kruger in 1999, it explains why junior developers may be overly confident in their solutions, why code reviews are contentious, and why experienced engineers often hedge their estimates — they understand how much they don't know.
@@ -14,3 +14,5 @@ The Dunning-Kruger Effect is a cognitive bias in which people with limited knowl
 - [[bergerMoreBeautifulQuestion2014|A More Beautiful Question]] — the discipline of questioning your own assumptions counteracts the effect
 - [[Confirmation Bias]] — overconfidence is reinforced by seeking information that confirms existing beliefs
 - [[Peter Principle]] — people may be promoted based on confidence that outpaces competence
+- [[pascalPascalPensees1660|Pensées]]: Pascal's Pensées
+- [[2026-11-22 Pascal Says the Half-Learned Trouble the World More Than the Simple or the Wise]]: a seventeenth-century version

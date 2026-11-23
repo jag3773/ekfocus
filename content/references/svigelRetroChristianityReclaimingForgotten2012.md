@@ -12,6 +12,7 @@ publisher: Crossway
 collections:
   - "[[Church]]"
 status: processed
+ingested: 2026-11-22
 attachments:
   - "[[svigelRetroChristianityReclaimingForgotten2012.pdf]]"
 highlights: 94
@@ -59,7 +60,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-21T22:01:00.534Z
+modified: 2026-11-22T16:56:47.038Z
 ---
 
 ## Bibliography

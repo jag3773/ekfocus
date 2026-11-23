@@ -10,6 +10,7 @@ authors:
 year: 2021
 publisher: Ten Speed Press
 status: processed
+ingested: 2026-11-22
 attachments:
   - "[[cronStoryHowUse2021.pdf]]"
 highlights: 134
@@ -19,7 +20,7 @@ zotero: zotero://select/library/items/9KMH6ZG7
 related:
   - "[[cteintrocommercialsRunGirlCommercial2014]]"
 publish: true
-modified: 2026-11-21T20:43:58.199Z
+modified: 2026-11-22T16:56:47.030Z
 ---
 
 ## Bibliography

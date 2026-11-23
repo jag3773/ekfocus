@@ -1,6 +1,6 @@
 ---
 publish: true
-modified: 2026-11-17T23:09:36.160Z
+modified: 2026-11-22T16:53:24.341Z
 ---
 
 The role assigned to Israel ([[Exodus 19#19:6|Exodus 19:6]]) and transferred to the church ([[1 Peter 2#2:9|1 Peter 2:9]], [[Revelation 1#1:6|Revelation 1:6]]): mediating God's presence to the world. Priests stood between God and the people. They offered sacrifices, maintained the [[temple]], and taught God's law.
@@ -33,3 +33,5 @@ Peter transfers the priestly identity to the church: believers are "a royal [[pr
 
 ## Related
 - [[Adam Was the First Priest Commissioned to Guard and Expand the Garden-Temple]]: [[bealeGodDwellsUs2014|Beale]] traces the priestly calling back to Adam in Eden
+- [[2026-11-22 Shared Priesthood Does Not Abolish Distinct Leadership Roles]]: Jones and Wilder on the royal priesthood and church leaders
+- [[2026-11-22 Adam Was a Priest-King in a Garden Sanctuary]]: the royal priesthood traced back to Eden

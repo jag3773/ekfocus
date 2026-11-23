@@ -13,6 +13,7 @@ publisher: B&H Books
 collections:
   - "[[Church]]"
 status: processed
+ingested: 2026-11-22
 attachments:
   - "[[christophersonKingdomFirstStarting2015.pdf]]"
 highlights: 221
@@ -65,7 +66,7 @@ related:
   - "[[woodSevenThingsIve2021]]"
   - "[[addisonMovementsThatChange2011]]"
 publish: true
-modified: 2026-11-21T22:01:00.484Z
+modified: 2026-11-22T16:56:47.030Z
 ---
 
 ## Bibliography
