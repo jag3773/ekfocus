@@ -1,7 +1,7 @@
 ---
 date: 2006
 publish: true
-modified: 2026-11-17T22:41:14.070Z
+modified: 2026-12-01T10:09:29.693Z
 aliases:
   - "/docs/2006-lu-exodus-notes-fowler"
 ---
@@ -5236,3 +5236,4 @@ Church
 
 ## Related
 - [[fretheimExodus1991|Fretheim, Exodus (Interpretation)]]: the commentary whose outline these notes follow
+- [[Chiasmus]]: the chiasms these notes record in Exodus 2 and 6:2-8
